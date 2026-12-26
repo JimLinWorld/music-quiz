@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>音樂問答旅程</title>
+<meta name="claude:search" content="繁體中文音樂知識闖關選擇題遊戲。輸入名稱後選擇主題，在「義大利音樂術語」80 關與「西洋音樂史」120 關中逐關答題、收集星星、分組解鎖；可把題目分三級收藏並集中管理，附術語與音樂史手冊、錯題本、節拍器試聽與義大利文發音。深紫星空底配金色譜紙邊框。">
+<script>try{document.documentElement.dataset.skin=localStorage.getItem("mq_skin")||"default";document.documentElement.dataset.fs=localStorage.getItem("mq_fs")||"std"}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Libre+Baskerville:ital,wght@1,400;1,700&display=swap">
+<style>
+/* ===== 外觀主題（色票） ===== */
+:root{--bg-main:#15132b;--bg-card:#1d1a38;--text-main:#f3eaff;--text-muted:#b3a9d1;--accent:#ffd166;--accent-text:#2b1d10;--accent-edge:#f2b93b;--border:#7d5585;--panel:#1d1a38ee;--frame:#3b3566;--frame-dash:#c76f98;--btn:#2b2750;--btn-shadow:#4a3158;--title:#ff9ec2;--ref:#ffd166;--qcard:#262352;--qline:#4a5a96;--scene:#3a3468;--deep:#141230;--sel:#7a2e5a;--sel-text:#fff;--ok-bg:#1f5a45;--ok-line:#6fbf73;--no-bg:#6e2f45;--no-line:#e8776d;--bad-bg:#5c1430;--bad-head:#ff9aad;--good-text:#7ee2a0;--box1:#2b2750;--box2:#26345c;--box3:#3d3222;--box4:#1f4238;--wc-line:transparent;color-scheme:dark}
+:root[data-skin=parchment]{--bg-main:#F5EFE6;--bg-card:#EBE1D1;--text-main:#3E2723;--text-muted:#795548;--accent:#8A6508;--accent-text:#FFFFFF;--accent-edge:#664a04;--border:#D7C9B8;--panel:#EBE1D1;--frame:#D7C9B8;--frame-dash:#8A6508;--btn:#FAF6EF;--btn-shadow:#c4b29b;--title:#6D3B1F;--ref:#7a5806;--qcard:#F5EFE6;--qline:#C9B596;--scene:#F5EFE6;--deep:#FBF8F2;--sel:#6D4C41;--sel-text:#fff;--ok-bg:#d8ead0;--ok-line:#558b2f;--no-bg:#f4d3cf;--no-line:#b23b30;--bad-bg:#f9e0dc;--bad-head:#9f1d2f;--good-text:#2e6b2f;--box1:#F5EFE6;--box2:#FBF7EF;--box3:#F3E6C8;--box4:#E4ECD8;--wc-line:#C9B596;color-scheme:light}
+:root[data-skin=sanctuary]{--bg-main:#141923;--bg-card:#1E2534;--text-main:#F3F4F6;--text-muted:#9CA3AF;--accent:#D4AF37;--accent-text:#141923;--accent-edge:#a9882a;--border:#2E374A;--panel:#1E2534;--frame:#2E374A;--frame-dash:#8d7a3a;--btn:#273044;--btn-shadow:#0d111a;--title:#E3C565;--ref:#E3C565;--qcard:#232c3f;--qline:#3d4963;--scene:#2E374A;--deep:#141923;--sel:#5c4d1c;--sel-text:#fff;--ok-bg:#1f4a3a;--ok-line:#5fae74;--no-bg:#5a2b38;--no-line:#d97a72;--bad-bg:#451a28;--bad-head:#ff9aad;--good-text:#7ee2a0;--box1:#252f44;--box2:#22304a;--box3:#383224;--box4:#1f3a35;--wc-line:#2E374A;color-scheme:dark}
+:root[data-skin=olive]{--bg-main:#F4F7F4;--bg-card:#E6EDE6;--text-main:#1E3226;--text-muted:#526B5C;--accent:#3B7A57;--accent-text:#FFFFFF;--accent-edge:#2c5c41;--border:#C8D6C8;--panel:#E6EDE6;--frame:#C8D6C8;--frame-dash:#3B7A57;--btn:#FAFCFA;--btn-shadow:#aebfae;--title:#2F6246;--ref:#2F6246;--qcard:#F4F7F4;--qline:#B4C8B4;--scene:#F4F7F4;--deep:#FFFFFF;--sel:#2F6246;--sel-text:#fff;--ok-bg:#d3ead6;--ok-line:#3B7A57;--no-bg:#f6d8d6;--no-line:#b23b30;--bad-bg:#fbe4e4;--bad-head:#9f1d2f;--good-text:#22703f;--box1:#F4F7F4;--box2:#FFFFFF;--box3:#F3EFDC;--box4:#DCEADF;--wc-line:#B4C8B4;color-scheme:light}
+:root[data-skin=contrast]{--bg-main:#FFFFFF;--bg-card:#FFFFFF;--text-main:#000000;--text-muted:#222222;--accent:#0B3D91;--accent-text:#FFFFFF;--accent-edge:#06245a;--border:#222222;--panel:#FFFFFF;--frame:#000000;--frame-dash:#0B3D91;--btn:#FFFFFF;--btn-shadow:#000000;--title:#000000;--ref:#0B3D91;--qcard:#FFFFFF;--qline:#000000;--scene:#F5EFE6;--deep:#FFFFFF;--sel:#0B3D91;--sel-text:#fff;--ok-bg:#d8ead0;--ok-line:#558b2f;--no-bg:#f4d3cf;--no-line:#b23b30;--bad-bg:#f9e0dc;--bad-head:#9f1d2f;--good-text:#2e6b2f;--box1:#FFFFFF;--box2:#FFFFFF;--box3:#FFF7D6;--box4:#E8F4E8;--wc-line:#000000;color-scheme:light}
+:root[data-skin=galilee]{--bg-main:#EEF4F8;--bg-card:#E1ECF3;--text-main:#14293D;--text-muted:#4A6478;--accent:#1F5A85;--accent-text:#FFFFFF;--accent-edge:#143d5c;--border:#C2D5E2;--panel:#E1ECF3;--frame:#C2D5E2;--frame-dash:#1F5A85;--btn:#F8FBFD;--btn-shadow:#A9C0D0;--title:#17486B;--ref:#1F5A85;--qcard:#EEF4F8;--qline:#AFC8D8;--scene:#F4F7F4;--deep:#FFFFFF;--sel:#1F5A85;--sel-text:#fff;--ok-bg:#d3ead6;--ok-line:#3B7A57;--no-bg:#f6d8d6;--no-line:#b23b30;--bad-bg:#fbe4e4;--bad-head:#9f1d2f;--good-text:#22703f;--box1:#EEF4F8;--box2:#FFFFFF;--box3:#F4EFDD;--box4:#E0EFEA;--wc-line:#AFC8D8;color-scheme:light}
+:root[data-skin=rose]{--bg-main:#FBF3F1;--bg-card:#F5E6E3;--text-main:#4A2630;--text-muted:#80585F;--accent:#A8435E;--accent-text:#FFFFFF;--accent-edge:#7d2e44;--border:#E5CAC6;--panel:#F5E6E3;--frame:#E5CAC6;--frame-dash:#A8435E;--btn:#FDF9F8;--btn-shadow:#D6B1AC;--title:#8C3048;--ref:#8C3048;--qcard:#FBF3F1;--qline:#DDB9B4;--scene:#F5EFE6;--deep:#FBF8F2;--sel:#8C3048;--sel-text:#fff;--ok-bg:#d8ead0;--ok-line:#558b2f;--no-bg:#f4d3cf;--no-line:#b23b30;--bad-bg:#f9e0dc;--bad-head:#9f1d2f;--good-text:#2e6b2f;--box1:#FBF3F1;--box2:#FFFFFF;--box3:#F7EBD6;--box4:#EAF0E4;--wc-line:#DDB9B4;color-scheme:light}
+:root[data-skin=starry]{--bg-main:#05070D;--bg-card:#10141F;--text-main:#F1F4FA;--text-muted:#9AA4B8;--accent:#7CB0FF;--accent-text:#06101F;--accent-edge:#4F83D6;--border:#2A3346;--panel:#10141F;--frame:#2A3346;--frame-dash:#3F5C8F;--btn:#1A2030;--btn-shadow:#000000;--title:#A9CBFF;--ref:#9CC2FF;--qcard:#151B29;--qline:#33415E;--scene:#202A40;--deep:#05070D;--sel:#23406E;--sel-text:#FFFFFF;--ok-bg:#163A2A;--ok-line:#52B174;--no-bg:#46212A;--no-line:#E07A72;--bad-bg:#3D1520;--bad-head:#FF9AAD;--good-text:#7EE2A0;--box1:#161C2A;--box2:#182338;--box3:#2E2818;--box4:#162E26;--wc-line:#2A3346;color-scheme:dark}
+/* ===== 共用 ===== */
+*{box-sizing:border-box;min-width:0}
+html{font-size:18px;background:var(--bg-main);padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+:root[data-fs=big]{font-size:21px}:root[data-fs=xl]{font-size:24px}
+body{margin:0;font-family:Huninn,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;color:var(--text-main);background:var(--bg-main);overflow-x:clip}
+:root[data-skin=default] body{background:linear-gradient(#241b45,#11243d) fixed}
+#app{--serif:"Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;width:calc(100% - 12px);max-width:480px;height:calc(100dvh - 12px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));margin:6px auto;padding:12px;overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:2px solid var(--frame);outline:3px dashed var(--frame-dash);border-radius:24px}
+#app.hurt{border-color:#ff4d6d;box-shadow:inset 0 0 0 4px #ff4d6d}
+p{margin:5px 0}h1,h2,h3{margin:0;color:var(--title);font-family:var(--serif)}
+i.it{font-family:"Libre Baskerville","Baskerville","Times New Roman",serif;font-style:italic;font-size:.94em}
+svg.sg{height:1.05em;width:auto;vertical-align:-.18em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+button,input{font:inherit;color:var(--text-main);border:2px solid var(--border);background:var(--btn);border-radius:14px;padding:10px 14px;min-height:44px}
+button{cursor:pointer;box-shadow:0 3px 0 var(--btn-shadow);touch-action:manipulation}
+button:active:not(:disabled){transform:translateY(2px);box-shadow:0 1px 0 var(--btn-shadow)}
+button:disabled{cursor:default}
+button:focus-visible,input:focus-visible{outline:3px solid var(--title);outline-offset:2px}
+button.main{background:var(--accent);color:var(--accent-text);border-color:var(--accent-edge);box-shadow:0 3px 0 var(--accent-edge);font-weight:700}
+.full{display:block;width:100%;margin:8px 0}
+.row{display:flex;gap:8px;margin:8px 0}.row>button{flex:1;padding-inline:6px}
+.mu{color:var(--text-muted);font-size:.8rem}.c{text-align:center}
+/* 雙線金框 */
+.plate{position:relative;text-align:center;padding:16px 14px 12px;margin:0 0 10px;border:2px solid var(--accent);border-radius:8px;background:var(--bg-card);box-shadow:inset 0 0 0 4px var(--bg-card),inset 0 0 0 5px var(--accent)}
+.plate h1{font-size:1.65rem;letter-spacing:.06em;line-height:1.3;overflow-wrap:anywhere}
+.plate .ic{position:absolute;top:10px;width:44px;height:44px;padding:0;border-radius:50%;box-shadow:none;z-index:1}.plate .ic.r{right:10px}.plate .ic.l{left:10px}
+.plate .tag{display:block;margin:0 48px;color:var(--text-muted);font-size:.78rem}
+.plate .tag+.staff{margin-top:16px}.plate b{color:var(--ref)}.staff{display:block;width:100%;height:auto;color:var(--accent)}
+.hd{display:flex;align-items:center;gap:8px;margin-bottom:8px}.hd h2{flex:1;text-align:center;font-size:1.15rem}.hd button{padding:4px 12px;font-size:.9rem}.hd .sp{width:66px}
+/* 主題卡 */
+.topic{display:block;width:100%;text-align:left;padding:14px;margin:0 0 12px;border:1px solid var(--accent);border-radius:12px}
+.topic h2{font-size:1.3rem}.topic .top{display:flex;align-items:center;gap:12px}.topic .em{flex:none;width:58px;height:58px;border-radius:50%;background:var(--scene);color:var(--accent);display:grid;place-items:center}.topic .em svg{width:36px;height:36px}
+.topic:disabled{border-style:dashed;border-color:var(--border);box-shadow:none}.topic:disabled h2{color:var(--text-muted)}
+.bar{height:8px;border-radius:4px;background:color-mix(in srgb,var(--text-muted) 30%,transparent);margin:10px 0 4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+/* 關卡 */
+.go{font-family:var(--serif);font-size:1.1rem;line-height:1.35}.go small{display:block;font-family:Huninn,"PingFang TC",sans-serif;font-weight:400;font-size:.8rem}
+.pg{display:flex;align-items:center;gap:8px;margin:6px 0}.pg button{width:48px;padding:0}.pg p{flex:1;margin:0;text-align:center;font-family:var(--serif)}.pg small{display:block;font-family:Huninn,"PingFang TC",sans-serif}
+.gh{display:flex;justify-content:space-between;gap:8px;margin:10px 2px 5px;font-size:.86rem}.gh span{color:var(--text-muted)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.grid button{display:flex;flex-direction:column;align-items:center;justify-content:center;height:60px;padding:0;border:1px solid var(--accent);border-radius:8px;font-family:var(--serif);font-size:1.05rem;line-height:1.15}
+.grid button.boss{border-width:3px;border-style:double}.grid button.done{background:var(--ok-bg)}.grid button.now{box-shadow:0 0 0 2px var(--accent)}
+.grid button:disabled{color:var(--text-muted);border-color:var(--border);box-shadow:none;opacity:.75}
+.grid small{color:var(--ref);font-size:.68rem;letter-spacing:1px}.grid svg{width:16px;height:16px}
+.tiles{display:flex;gap:8px;margin-top:12px}.tiles button{flex:1;padding-inline:4px;font-size:min(1rem,19px);border:1px solid var(--accent);border-radius:10px}.tiles b{display:block;color:var(--ref)}
+/* 作答 */
+.qb{display:flex;align-items:center;gap:8px}.qb button{padding:4px 10px;font-size:.9rem}.seg{flex:1;display:flex;gap:3px}.seg i{flex:1;height:8px;border-radius:4px;background:color-mix(in srgb,var(--text-muted) 35%,transparent)}.seg i.ok{background:var(--ok-line)}.seg i.no{background:var(--no-line)}.seg i.cur{background:var(--accent)}
+.hearts{display:flex;gap:2px}.hearts svg{width:19px;height:19px;fill:#ff4d6d}.hearts svg.x{fill:none;stroke:var(--text-muted);stroke-width:2}
+.nb{white-space:nowrap;color:var(--ref)}.lv{text-align:center;color:var(--text-muted);font-size:.84rem;margin:8px 0 4px}
+.q{background:var(--qcard);border:1px solid var(--accent);border-radius:10px;box-shadow:inset 0 0 0 3px var(--qcard),inset 0 0 0 4px color-mix(in srgb,var(--accent) 40%,transparent);padding:15px 14px;margin:0 0 10px;font-family:var(--serif);font-weight:700;font-size:1.18rem;line-height:1.6}
+.op{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:0 0 9px;border-radius:20px;line-height:1.4}
+div.op{border:2px solid;padding:10px 14px;min-height:50px}.op>span{flex:1}.op em{flex:none;font-style:normal;font-weight:700}
+.op.ok{background:var(--ok-bg);border-color:var(--ok-line)}.op.no{background:var(--no-bg);border-color:var(--no-line)}.op:disabled:not(.ok):not(.no){opacity:.55;box-shadow:none}
+.fb{border:3px solid var(--ok-line);border-radius:16px;background:var(--box4);padding:10px 14px;margin:4px 0 8px;line-height:1.65}.fb.bad{border-color:#ff4d6d;background:var(--bad-bg)}
+.fb h2{font-size:1.2rem;color:var(--good-text)}.fb.bad h2{color:var(--bad-head)}
+.nx{position:sticky;bottom:-12px;margin:0 -4px;padding:4px 4px 10px;background:linear-gradient(transparent,var(--bg-card) 30%)}.nx button{margin:4px 0 0}
+.beat{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;margin:0 0 9px;border-style:dashed;box-shadow:none;background:transparent}
+/* 發音 */
+.say{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-color:var(--accent);border-radius:12px;text-align:left;line-height:1.3}.say svg{flex:none;width:19px;height:19px;color:var(--ref)}.say small{color:var(--text-muted);font-size:.8rem}.say.spk,.say.spk svg,.say.spk small{background:var(--accent);color:var(--accent-text)}
+.pt{border:1px solid var(--accent);border-radius:12px;padding:5px 12px;line-height:1.4}.pt small{color:var(--text-muted);font-size:.8rem}.lb{margin:10px 0 5px;font-size:.86rem;color:var(--text-muted)}.terms{display:flex;flex-wrap:wrap;gap:8px}.miss{color:var(--bad-head)}
+/* 收藏 */
+.fav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.fav button{padding:6px 2px;border-radius:12px;font-size:.88rem;line-height:1.25;text-align:center}.fav button span{display:block;color:var(--ref);letter-spacing:1px}
+.fav button.on,.chips .on{background:var(--sel);color:var(--sel-text);border-color:var(--title)!important}.fav button.on span{color:inherit}
+.it-r{border:1px solid var(--border);border-radius:12px;background:var(--qcard);margin:8px 0;overflow:hidden}.it-r.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.it-h{display:flex;gap:10px;width:100%;text-align:left;border:0;border-radius:0;background:none;box-shadow:none;padding:10px 12px;line-height:1.5}.it-h>span:first-child{flex:none;color:var(--ref);width:2.9em;font-size:.86rem;line-height:1.75}.it-h>span:last-child{flex:1}.it-h small{display:block;color:var(--text-muted);font-size:.78rem}
+.it-b{padding:0 12px 12px;line-height:1.65}.it-b b{color:var(--good-text)}
+.sum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}.sum button{padding:6px 2px;font-size:.84rem;line-height:1.3;text-align:center;border-radius:10px}.sum b{display:block;color:var(--ref);font-size:1.1rem}.sum .on{box-shadow:0 0 0 2px var(--accent)}
+.sel2{display:flex;gap:8px;margin:8px 0}.sel2 select{flex:1;font:inherit;font-size:16px;color:var(--text-main);background:var(--btn);border:2px solid var(--border);border-radius:12px;min-height:44px;padding:6px 8px}
+.dock{position:sticky;bottom:-12px;margin:8px -4px 0;padding:10px 6px 12px;background:var(--bg-card);border-top:2px solid var(--accent)}.dock p{text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:12;display:flex;align-items:center;gap:12px;width:max-content;max-width:calc(100% - 32px);padding:8px 14px;border-radius:14px;background:var(--text-main);color:var(--bg-main)}.toast button{min-height:44px;background:none;border:0;box-shadow:none;color:inherit;text-decoration:underline;font-weight:700}
+/* 結果 */
+.res{text-align:center;padding:22px 12px;border:2px solid var(--accent);border-radius:16px;background:var(--bg-card);margin:10px 0}
+.res.bad{border-color:#ff5c7a;background:var(--bad-bg)}.res h1{font-size:2.1rem}.res.bad h1{color:var(--bad-head)}
+.stars{font-size:2.6rem;letter-spacing:.12em;color:var(--accent);line-height:1.3}.stars s{text-decoration:none;opacity:.25}
+.stars span{display:inline-block;animation:pop .45s cubic-bezier(.3,1.7,.5,1) both}@keyframes pop{from{opacity:0;transform:scale(0)}}
+.un{padding:8px;border-radius:10px;background:var(--ok-bg);font-weight:700}
+.wr{border:1px solid var(--border);border-radius:12px;background:var(--qcard);padding:10px 12px;margin:8px 0;line-height:1.6}.wr b{color:var(--good-text)}.wr p{margin:2px 0}
+/* 手冊 */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{padding:4px 12px;border-radius:999px;font-size:.88rem;box-shadow:none}.chips .on{background:var(--sel);color:var(--sel-text);border-color:var(--title)}
+#find{width:100%}
+.tm{border:1px solid var(--border);border-radius:12px;background:var(--qcard);margin:7px 0}.tm summary{cursor:pointer;padding:10px 12px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;list-style:none}.tm summary::-webkit-details-marker{display:none}.tm summary span{text-align:right;font-size:.86rem;color:var(--text-muted)}.tm div{padding:0 12px 10px;line-height:1.65;font-size:.94rem}
+/* 登入與設定 */
+.who{padding:14px;border:1px solid var(--accent);border-radius:12px;background:var(--bg-card)}.who label{display:block;text-align:center;color:var(--title);font-family:var(--serif);font-weight:700;font-size:1.2rem;margin-bottom:8px}.who input{width:100%;text-align:center}
+.mask{position:fixed;inset:0;z-index:9;background:#000a;display:flex;padding:14px;overflow-y:auto}.set{margin:auto;width:100%;max-width:400px;padding:14px;background:var(--bg-card);border:2px solid var(--border);border-radius:20px}.set h3{font-size:1rem;margin:14px 0 6px}.set .hd .x{width:44px;padding:0}
+.sk{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sk button{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:.9rem;text-align:left}.on{border-color:var(--accent)!important}.sk .on,.fz .on{box-shadow:0 0 0 2px var(--accent)}.dot{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid #8888}
+.cr{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--border);text-align:center;font-size:.8rem;line-height:1.6;color:var(--text-muted)}.nr{display:flex;gap:8px}.nr input{flex:1;font-size:max(16px,1rem)}.nm{min-height:1.4em;margin:4px 0 0;font-size:.84rem;color:var(--good-text)}.nm.err{color:var(--bad-head)}
+.fz{display:flex;gap:8px}.fz button{flex:1;padding:8px 2px}
+@media(orientation:landscape) and (max-height:560px){#app{max-width:900px}#app:has(>#ops){display:grid;grid-template-columns:1fr 1fr;column-gap:14px;align-content:start}#app>.qb,#app>.lv{grid-column:1/-1}#app>.q{align-self:start}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head>
+<body><main id="app"><p class="c mu">題庫載入中…</p></main>
+<script src="terms.js"></script>
+<script src="history.js"></script>
+<script>
+{
+/* ===== 設定 ===== */
+const PER_PLAY=10,PAGE=10;   // 每次 10 題、每頁 10 關
+// 西洋音樂史題庫依規格書格式存放，載入時轉成與術語題庫相同的內部格式
+const fromLevels=d=>d&&{stages:d.levels.map(l=>({stage:l.level_id,stage_title:l.title,stage_type:l.group,questions:l.questions.map(q=>({id:q.question_id,question_type:q.category,category:q.category,difficulty:q.difficulty,question_text:q.question,options:q.options,correct_answer:q.correct_answer,explanation:q.explanation,terms:q.key_points}))})),glossary:d.glossary};
+const TIER=["新手啟程","技巧與情緒","速度精修","大師之門","速度 × 情緒","程度限定","動態歷程","終極模考"];
+const TIER_H=["古希臘到文藝復興初期","文藝復興到巴洛克","古典與浪漫的起點","現代語法與基礎理論","巴洛克與古典大師","浪漫大師","國民樂派與現代","體裁與專題比較","交響、協奏與歌劇全史","體裁全史與作品辨識","推理題與綜合模考","專題卷與終極魔王"];
+const TOPICS=[
+ {id:"terms",name:"義大利音樂術語",desc:"速度、力度、情緒到樂譜路線",data:window.TERMS_DATA,group:5,hearts:()=>3,boss:n=>n%5===4||n>74,book:"術語手冊",unit:"詞",tier:TIER,icon:'<path d="M4 24 30 12M4 24l26 12" /><path d="M36 14v18"/><circle cx="32" cy="33" r="4" fill="currentColor"/>'},
+ {id:"history",name:"西洋音樂史",desc:"從古希臘到當代，人物、作品與風格",data:fromLevels(window.HISTORY_DATA),group:10,hearts:n=>n>=80?2:3,boss:n=>n%10===9||n>103,book:"音樂史手冊",unit:"條",tier:TIER_H,icon:'<path d="M12 8c10 0 14 8 14 16s6 14 14 14M12 8c-6 0-6 8 0 8h8M12 8v26c0 6 6 8 10 4h18"/>'}];
+const SKINS=[["default","經典原版","#3a3468","#ff9ec2"],["parchment","羊皮樂譜","#F5EFE6","#8A6508"],["sanctuary","歌劇院夜幕","#141923","#D4AF37"],["olive","田園晨光","#F4F7F4","#3B7A57"],["galilee","水上音樂藍","#EEF4F8","#1F5A85"],["rose","玫瑰騎士","#FBF3F1","#A8435E"],["starry","星空夜曲","#10141F","#7CB0FF"],["contrast","高對比清晰","#FFFFFF","#0B3D91"]];
+
+/* ===== 工具 ===== */
+const app=document.getElementById("app"),$=s=>app.querySelector(s);
+const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SEGNO='<svg class="sg" viewBox="0 0 24 28" role="img" aria-label="Segno 記號"><path d="M17 8c0-5-9-6-10-1-1 6 11 7 10 13-1 5-10 4-10-1M4 25 20 3"/><circle cx="4.5" cy="13" r="1.2"/><circle cx="19.5" cy="15" r="1.2"/></svg>';
+const CODA='<svg class="sg" viewBox="0 0 24 28" role="img" aria-label="Coda 尾聲記號"><ellipse cx="12" cy="14" rx="6.5" ry="8.5"/><path d="M12 2v24M2 14h20"/></svg>';
+// 文字格式：義大利文以樂譜斜體呈現，𝄋 ⊕ 用向量圖避免手機缺字
+const fmt=s=>T?.id==="history"?esc(s):fmtI(s);
+const fmtI=s=>esc(s).replace(/&[a-z#0-9]+;|[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ.']*(?:[ -]+[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ.']*)*/g,m=>m[0]==="&"||/^(BPM|[A-G]|[A-G] [A-G])$/.test(m)?m:`<i class="it">${m}</i>`).replace(/𝄋/g,SEGNO).replace(/⊕/g,CODA);
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const show=h=>{stopBeat();hush();document.querySelector(".toast")?.remove();app.className="";app.innerHTML=h;app.scrollTop=0};
+const star=(n,t=3)=>"★".repeat(n)+"☆".repeat(t-n);
+const LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
+const HEART=x=>`<svg viewBox="0 0 24 24" class="${x?"":"x"}"><path d="M12 20.5C5 15.500 2.500 12 2.500 8.500a4.800 4.800 0 0 1 9.500-1.600 4.800 4.800 0 0 1 9.500 1.600c0 3.500-2.500 7-9.500 12z"/></svg>`;
+const STAFF=`<svg class="staff" viewBox="0 0 340 92" aria-hidden="true" fill="none" stroke="currentColor"><g stroke-width="1" opacity=".55">${[0,1,2,3,4].map(i=>`<path d="M14 ${18+i*10}H326"/>`).join("")}</g><path d="M14 18v40M322 18v40" stroke-width="1.500"/><path d="M326 18v40" stroke-width="4"/>${[[58,53,1],[98,43,1],[138,48,1],[178,33,1],[218,38,0],[258,23,0]].map(([x,y,u])=>`<ellipse cx="${x}" cy="${y}" rx="6.500" ry="4.600" transform="rotate(-18 ${x} ${y})" fill="currentColor" stroke="none"/><path d="M${u?x+6:x-6} ${y}V${u?y-30:y+30}" stroke-width="1.800"/>`).join("")}<path d="M64 23 104 13M144 18 184 3" stroke-width="5"/><path d="M212 68 252 53" stroke-width="5"/><path d="M214 86 130 78l84-8" transform="translate(-30 1)" stroke-width="1.500"/><text x="52" y="84" font-family="Libre Baskerville,Baskerville,Times New Roman,serif" font-style="italic" font-weight="700" font-size="19" fill="currentColor" stroke="none">p</text><text x="206" y="84" font-family="Libre Baskerville,Baskerville,Times New Roman,serif" font-style="italic" font-weight="700" font-size="19" fill="currentColor" stroke="none">ff</text></svg>`;
+
+/* ===== 存檔：本機為主；在 Claude 上開啟時另存到本人的雲端空間 ===== */
+let db={cur:"",at:0,p:{}};
+try{const d=JSON.parse(ls.get("mq1"));if(d&&d.p)db=d}catch(e){}
+let T=null,g=null,page=0;
+const prog=(t=T,n=db.cur)=>{const p=db.p[n]||(db.p[n]={});const d=p[t.id]||(p[t.id]={card:{},bad:[],miss:{}});if(!d.miss){d.miss={};for(const b of d.bad)d.miss[b]=1;delete d.seen}d.fav||={};return d};
+let cloud=null,timer,busy=false;
+function save(){db.at=Date.now();ls.set("mq1",JSON.stringify(db));if(cloud){clearTimeout(timer);timer=setTimeout(sync,1500)}}
+function mergeTopics(P,Q,newer){for(const t in Q){const b=Q[t],a=P[t];if(!a){P[t]=b;continue}
+  for(const k in b.card)if(!a.card[k]||b.card[k].stars>a.card[k].stars)a.card[k]=b.card[k];
+  a.fav||={};for(const k in b.fav)if(!a.fav[k]||b.fav[k].at>a.fav[k].at)a.fav[k]=b.fav[k];
+  a.miss||={};for(const k in b.miss)a.miss[k]=Math.max(a.miss[k]||0,b.miss[k]);if(newer)a.bad=b.bad||[]}}
+function merge(o){ // 進度只增不減，兩台裝置各玩各的也不會互相蓋掉
+  if(!o||!o.p)return;const newer=o.at>db.at;
+  for(const n in o.p){if(Object.hasOwn(db.p,n))mergeTopics(db.p[n],o.p[n],newer);else db.p[n]=o.p[n]}
+  // 改名紀錄：舊名字的進度併到新名字，避免改名後舊名字又從另一台裝置跑回來
+  db.names||={};for(const n in o.names)if(!Object.hasOwn(db.names,n)||o.names[n].at>db.names[n].at)db.names[n]=o.names[n];
+  for(let k=0;k<20;k++){const n=Object.keys(db.p).find(n=>Object.hasOwn(db.names,n)&&db.names[n].to);if(!n)break;const to=db.names[n].to,old=db.p[n];delete db.p[n];
+    if(Object.hasOwn(db.p,to))mergeTopics(db.p[to],old,false);else db.p[to]=old;if(db.cur===n)db.cur=to}
+}
+function rename(v){const old=db.cur,at=Date.now();db.p=Object.fromEntries(Object.entries(db.p).map(([k,d])=>[k===old?v:k,d]));db.cur=v;(db.names||={})[old]={at,to:v};db.names[v]={at};save()}
+async function sync(){if(busy)return;busy=true;try{const s=await cloud.get();if(s.exists)merge(JSON.parse(s.data().json));const j=JSON.stringify(db);ls.set("mq1",j);if(!s.exists||s.data().json!==j)await cloud.set({json:j})}catch(e){}busy=false}
+(async()=>{try{if(!window.claude?.use)return;const [d,u]=await Promise.all([claude.use("db"),claude.use("user")]);const id=d&&u&&await u.id();if(!id)return;
+  cloud=d.doc(`data/users/${id}/progress`);const had=Object.keys(db.p).length;await sync();if(!had&&Object.keys(db.p).length&&$(".who"))login();else if($(".topic"))topics()}catch(e){}})();
+
+/* ===== 義大利文發音：優先用裝置的義大利語語音，沒有時改用 Claude 語音 ===== */
+const IT=new Map("a ad affetto agio al allegrissimo andare anima arpa brio calando cantare cantata capo con destra e ed energico espressione forza fuoco larghissimo legare ma mano meno mezzo molto mosso moto niente non passione pedale peso piacere più poco portare rubare scherzo sinistra sordino staccare tanto tempo troppo un vivacissimo".split(" ").map(w=>[w,w]));
+for(const t of TOPICS[0].data?.glossary||[]){for(const w of t.it.split(" "))if(!/\./.test(w))IT.set(w.toLowerCase(),w.toLowerCase());if(t.ab&&!t.ab.includes(" "))IT.set(t.ab.toLowerCase(),t.it.toLowerCase())}
+IT.set("sord.","sordino");IT.set("lib.","libitum");
+// 整串都是義大利文才發音，英文或法文同源詞會略過
+const spoken=m=>{const w=m.toLowerCase().split(/[ -]+/).map(x=>IT.get(x)||IT.get(x.replace(/\.$/,"")));return w.every(Boolean)?w.join(" "):""};
+const RUN=/&[a-z#0-9]+;|[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ.']*(?:[ -]+[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ.']*)*/g;
+const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/></svg>';
+const syn=window.speechSynthesis;let tts=null,synBad=!syn,run=0,keep=[];
+const itVoice=()=>{try{const v=syn.getVoices().filter(v=>/^it\b/i.test(v.lang.replace("_","-")));return v.find(v=>v.localService)||v[0]}catch(e){}};
+try{syn?.getVoices()}catch(e){}
+(async()=>{try{tts=window.claude?.use?await claude.use("tts"):null;tts?.onLine?.(({id})=>{if(id!=null)light(id)})}catch(e){tts=null}})();
+const light=t=>app.querySelectorAll(".say").forEach(e=>e.classList.toggle("spk",t!=null&&e.dataset.t===t));
+function hush(){run++;try{syn?.cancel()}catch(e){}try{tts?.stop?.()?.catch?.(()=>{})}catch(e){}light(null)}
+function viaDevice(L,id){return new Promise((ok,no)=>{const v=itVoice();let i=0,on=false;
+  const dog=setTimeout(()=>{if(!on&&id===run){try{syn.cancel()}catch(e){}no(new Error("silent"))}},2500);
+  const one=()=>{if(id!==run){clearTimeout(dog);return ok()}if(i>=L.length)return ok();const t=L[i++];const u=new SpeechSynthesisUtterance(t);keep=[u];u.lang="it-IT";if(v)u.voice=v;u.rate=.85;
+    u.onstart=()=>{on=true;clearTimeout(dog);if(id===run)light(t)};u.onend=()=>{on=true;clearTimeout(dog);one()};u.onerror=e=>{clearTimeout(dog);id!==run||/interrupted|canceled/.test(e.error)?ok():no(e)};syn.speak(u)};
+  setTimeout(one,40)})}
+async function viaClaude(L){const lines=L.map(t=>({text:t+".",id:t,rate:.85}));try{await tts.speak(lines.map(l=>({...l,language:"it"})))}catch(e){if(/viewer_stopped|replaced|stopped|not_granted|busy|rate/.test(e?.code||""))throw e;await tts.speak(lines)}}
+async function speak(L){L=[...new Set(L)].filter(Boolean);stopBeat();hush();if(!L.length)return;const id=run;
+  const say=m=>{const n=$("#vm");if(n&&id===run)n.textContent=m};say("");
+  try{if(!synBad&&(itVoice()||!tts)){try{await viaDevice(L,id)}catch(e){if(id!==run)return;if(!tts)throw e;synBad=true;await viaClaude(L)}}else if(tts)await viaClaude(L);else throw new Error("none")}
+  catch(e){say("這個裝置目前無法播放發音，請確認音量，或改用 Safari、Chrome 開啟。")}
+  if(id===run)light(null)}
+// 發音按鈕：只有按下才念
+const sayBtn=([it,zh])=>{const t=it.replace(/（.*）/,"").split(" ").map(spoken).join(" ").trim();return `<button class="say" data-do="say" data-t="${esc(t)}" aria-label="念出 ${esc(it)}">${SPK}<span>${fmt(it)}${zh?` <small>${fmt(zh)}</small>`:""}</span></button>`};
+const termRow=q=>!q.terms?.length?"":T.id==="history"?`<p class="lb">本題重點</p><div class="terms">${q.terms.map(([a,b])=>`<span class="pt">${esc(a)}${b?` <small>${esc(b)}</small>`:""}</span>`).join("")}</div>`:`<p class="lb">本題術語，按一下聽發音</p><div class="terms">${q.terms.map(sayBtn).join("")}</div>`;
+
+/* ===== 節拍器 ===== */
+let ac,beatT;
+function stopBeat(){clearInterval(beatT);beatT=0;document.querySelectorAll(".beat").forEach(b=>b.textContent=`▶ 試聽 ♩ = ${b.dataset.b}`)}
+function beat(btn){if(beatT)return stopBeat();hush();const bpm=+btn.dataset.b;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){return}
+  btn.textContent=`■ 停止（♩ = ${bpm}）`;const iv=60/bpm;let next=ac.currentTime+.1,n=0;
+  const tick=()=>{while(next<ac.currentTime+.3){const o=ac.createOscillator(),v=ac.createGain();o.frequency.value=n%4?880:1320;v.gain.setValueAtTime(.0001,next);v.gain.exponentialRampToValueAtTime(.35,next+.004);v.gain.exponentialRampToValueAtTime(.0001,next+.07);o.connect(v).connect(ac.destination);o.start(next);o.stop(next+.08);next+=iv;if(++n>=16){clearInterval(beatT);beatT=setTimeout(stopBeat,iv*1000);return}}};
+  beatT=setInterval(tick,80);tick()}
+const beatBtn=b=>b?`<button class="beat" data-do="beat" data-b="${b}">▶ 試聽 ♩ = ${b}</button>`:"";
+
+/* ===== 畫面：登入、主題 ===== */
+const players=()=>Object.keys(db.p);
+function login(){T=null;g=null;show(`<div class="plate"><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">義大利術語 ♪ 西洋音樂史</span>${STAFF}<h1>音樂問答旅程</h1></div>
+<form class="who"><label for="nm">挑戰者</label><input id="nm" maxlength="12" autocomplete="off" placeholder="請輸入你的名字"><button class="main full">開始挑戰</button></form>
+${players().length?`<p class="c mu" style="margin-top:14px">或選擇已有的挑戰者</p>${players().map((n,i)=>`<button class="full" data-do="pick" data-i="${i}">${esc(n)}</button>`).join("")}`:""}`);
+$("form").onsubmit=e=>{e.preventDefault();const n=$("#nm").value.trim();if(!n)return $("#nm").focus();if(!Object.hasOwn(db.p,n)){db.p[n]={};(db.names||={})[n]={at:Date.now()}}db.cur=n;save();topics()}}
+const passed=p=>Object.keys(p.card).length,starSum=p=>Object.values(p.card).reduce((a,c)=>a+c.stars,0);
+function topics(){T=null;g=null;if(!Object.hasOwn(db.p,db.cur))return login();
+show(`<div class="plate"><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">挑戰者</span><h1>${esc(db.cur)}</h1>${STAFF}<p class="mu">選擇主題，兩個主題的進度各自獨立</p></div>
+${TOPICS.map((t,i)=>{const s=t.data?.stages,p=s&&prog(t);return `<button class="topic" data-do="topic" data-i="${i}" ${s?"":"disabled"}><div class="top"><span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" aria-hidden="true">${t.icon}</svg></span><div><h2>${t.name}</h2><span class="mu">${t.desc}</span></div></div>${s?`<div class="bar"><i style="width:${passed(p)/s.length*100}%"></i></div><span class="mu">已過 ${passed(p)} / ${s.length} 關　★ ${starSum(p)}</span>`:""}</button>`}).join("")}`)}
+
+/* ===== 關卡地圖 ===== */
+const ST=()=>T.data.stages,grpDone=(p,k)=>ST().slice(k*T.group,k*T.group+T.group).every((s,j)=>p.card[k*T.group+j]);
+const open=(p,n)=>n<T.group||grpDone(p,(n/T.group|0)-1)||!!p.card[n];
+const isBoss=n=>T.boss(n);
+function nextOpen(p){for(let n=0;n<ST().length;n++)if(!p.card[n]&&open(p,n))return n;return -1}
+function home(pg){g=null;const p=prog(),N=ST().length,nx=nextOpen(p);page=typeof pg==="number"?pg:(nx<0?0:nx)/PAGE|0;const s=page*PAGE;
+let h=`<div class="plate"><button class="ic l" data-do="topics" aria-label="回到主題選單">‹</button><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">${esc(db.cur)} 的挑戰</span><h1 style="font-size:1.4rem">${T.name}</h1><p>已過 <b>${passed(p)}</b> / ${N} 關　★ <b>${starSum(p)}</b></p></div>
+${nx<0?`<p class="un c">${N} 關全部通過！Bravissimo！</p>`:`<button class="main full go" data-do="play" data-n="${nx}">開始挑戰　第 ${nx+1} 關<small>${esc(ST()[nx].stage_title)}</small></button>`}
+<div class="pg"><button data-do="page" data-n="${page-1}" ${page?"":"disabled"} aria-label="前 10 關">◀</button><p><b>第 ${s+1}–${Math.min(N,s+PAGE)} 關</b><small class="mu">${T.tier[page]||""}</small></p><button data-do="page" data-n="${page+1}" ${s+PAGE<N?"":"disabled"} aria-label="後 10 關">▶</button></div>`;
+for(let k=s/T.group;k<Math.min(N,s+PAGE)/T.group;k++){const a=k*T.group,L=ST().slice(a,a+T.group),got=L.filter((_,j)=>p.card[a+j]).length,op=open(p,a);
+h+=`<div class="gh"><b>第 ${k+1} 組</b><span>${got===L.length?"全部通過 ✓":op?`${got} / ${L.length}${(k+1)*T.group<N?"，全過解鎖下一組":""}`:`通過第 ${k} 組後解鎖`}</span></div><div class="grid">${L.map((x,j)=>{const n=a+j,c=p.card[n],o=open(p,n);return `<button class="${isBoss(n)?"boss ":""}${c?"done ":""}${n===nx?"now":""}" data-do="play" data-n="${n}" ${o?"":"disabled"} aria-label="第 ${n+1} 關 ${esc(x.stage_title)}${c?`，${c.stars} 顆星`:o?"":"，未解鎖"}">${n+1}${o?`<small aria-hidden="true">${c?star(c.stars):isBoss(n)?"魔王":""}</small>`:LOCK}</button>`}).join("")}</div>`}
+h+=`<div class="tiles"><button data-do="book">${T.book}<b>${T.data.glossary?.length||0} ${T.unit}</b></button><button data-do="favs">題目收藏<b>${favAll().length} 題</b></button><button data-do="badbook">錯題本<b>${p.bad.length} 題</b></button></div>`;
+show(h);if(!T.data.glossary)$("[data-do=book]").remove()}
+
+/* ===== 抽題：同一次闖關不重複；答錯過的題目權重提高，錯越多次越容易出現 ===== */
+const weight=q=>1+2*(prog().miss[q.id]||0);            // 沒錯過 1 倍、錯 1 次 3 倍、錯 2 次 5 倍…
+const pickW=(L,k)=>L.map(q=>[Math.random()**(1/weight(q)),q]).sort((a,b)=>b[0]-a[0]).slice(0,k).map(x=>x[1]);
+const minBpm=n=>T.id==="terms"&&(n>=35&&n<40||n>=75)?2:0; // 36–40、76–80 關保證至少 2 題 BPM
+function draw(n){const Q=ST()[n].questions,must=pickW(Q.filter(q=>q.question_type==="bpm"),minBpm(n));
+  return mix([...must,...pickW(Q.filter(q=>!must.includes(q)),PER_PLAY-must.length)])}
+function play(n){if(!open(prog(),n))return;g={n,q:draw(n),k:0,log:[],mode:"stage"};ask()}
+function practice(){const m=index(),q=mix(prog().bad.map(i=>m.get(i)).filter(Boolean)).slice(0,PER_PLAY);if(!q.length)return;g={n:-1,q,k:0,log:[],mode:"bad"};ask()}
+let IDX={};const index=()=>IDX[T.id]||=new Map(ST().flatMap(s=>s.questions).map(q=>[q.id,q]));
+const H=()=>T.hearts(g.n);
+const lost=()=>g.log.filter(x=>!x.ok).length;
+function bar(){const l=lost();return `<div class="qb"><button data-do="quit" aria-label="離開本關">‹ 離開</button><div class="seg" role="img" aria-label="第 ${g.k+1} 題，共 ${g.q.length} 題">${g.q.map((_,i)=>`<i class="${g.log[i]?g.log[i].ok?"ok":"no":i===g.k?"cur":""}"></i>`).join("")}</div><span class="mu">${g.k+1}/${g.q.length}</span>${g.mode==="stage"?`<span class="hearts" role="img" aria-label="剩 ${H()-l} 顆心">${Array.from({length:H()},(_,i)=>HEART(i<H()-l)).join("")}</span>`:""}</div>`}
+function ask(){const x=g.q[g.k];g.lock=false;g.o=mix(Object.keys(x.options));
+show(`${bar()}<p class="lv">${g.mode==="stage"?`第 ${g.n+1} 關　${esc(ST()[g.n].stage_title)}${T.id==="history"?`　<span class="nb">難度 ${"★".repeat(x.difficulty)}</span>`:""}`:g.mode==="fav"?"收藏練習":"錯題練習"}${prog().miss[x.id]?`　<span class="miss">曾答錯 ${prog().miss[x.id]} 次</span>`:""}</p><div class="q" id="qt">${fmt(x.question_text)}</div><div id="ops" role="group" aria-labelledby="qt">${/♩ = \d+，|♩ = \d+ 時/.test(x.question_text)?beatBtn(+x.question_text.match(/♩ = (\d+)/)[1]):""}${g.o.map((o,i)=>`<button class="op" data-do="ans" data-i="${i}"><span>${fmt(x.options[o])}</span></button>`).join("")}<div id="fb" aria-live="polite"></div></div>`)}
+function answer(i){if(g.lock)return;g.lock=true;const x=g.q[g.k],pick=g.o[i],ok=pick===x.correct_answer,p=prog();g.log[g.k]={ok,pick};
+  if(ok){if(g.mode!=="stage")p.bad=p.bad.filter(b=>b!==x.id)}else{p.miss[x.id]=(p.miss[x.id]||0)+1;if(!p.bad.includes(x.id))p.bad.push(x.id)}
+  save();if(!ok)app.classList.add("hurt");
+  $(".qb").outerHTML=bar();
+  let ans;app.querySelectorAll(".op").forEach((b,j)=>{b.disabled=true;const o=g.o[j];if(o===x.correct_answer){b.classList.add("ok");b.insertAdjacentHTML("beforeend","<em>✓ 正解</em>");ans=b}else if(j===i){b.classList.add("no");b.insertAdjacentHTML("beforeend","<em>✗ 你選的</em>")}});
+  // 正解改成可點的文字列，義大利文可單獨點選發音
+  const box=document.createElement("div");box.className="op ok";box.innerHTML=`<span>${fmt(x.options[x.correct_answer])}</span><em>✓ 正解</em>`;ans.replaceWith(box);
+  const l=H()-lost(),dead=g.mode==="stage"&&l<=0,last=g.k===g.q.length-1;
+  $("#fb").innerHTML=`<div class="fb ${ok?"":"bad"}"><h2>${ok?"答對了！":g.mode!=="stage"?"再記一次！":dead?`${"零一兩三"[H()]}顆心用完了`:`答錯了！剩 ${l} 顆心`}</h2><p>${fmt(x.explanation)}</p></div>${termRow(x)}<p id="vm" class="mu c" role="status"></p>${favRow(x.id)}${x.bpm&&!$("#ops>.beat")?beatBtn(x.bpm):""}<div class="nx"><button class="main full" data-do="next">${dead||last?"看結果":"下一題"}</button></div>`;
+  const n=$(".nx button"),A=app.getBoundingClientRect();n.focus({preventScroll:true});
+  // 捲到看得見解析與收藏，但不把正解捲出畫面
+  const over=Math.min($(".favs").getBoundingClientRect().bottom+84-A.bottom,box.getBoundingClientRect().top-A.top-10);if(over>0)app.scrollTo({top:app.scrollTop+over,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+function next(){if(!g.lock)return;if(g.mode==="stage"&&lost()>=H())return fail();if(++g.k<g.q.length)return ask();g.mode==="stage"?win():g.mode==="fav"?favDone():badDone()}
+const wrongs=()=>g.q.filter((_,i)=>g.log[i]&&!g.log[i].ok);
+const wrongList=L=>L.map(q=>`<div class="wr"><p>${fmt(q.question_text)}</p><p><b>✓ ${fmt(q.options[q.correct_answer])}</b>${prog().miss[q.id]?`　<span class="mu">累計答錯 ${prog().miss[q.id]} 次</span>`:""}</p><p class="mu">${fmt(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`).join("");
+function win(){const p=prog(),n=g.n,st=3-lost(),k=n/T.group|0,was=grpDone(p,k);if(!p.card[n]||p.card[n].stars<st)p.card[n]={stars:st,at:Date.now()};save();
+  const un=!was&&grpDone(p,k)&&(k+1)*T.group<ST().length,nx=nextOpen(p),w=wrongs(),[a,b]=[["Bene！","過關了，再練熟一點"],["Bravo！","表現很棒"],["Bravissimo！","全部答對，完美演出"]][st-1];
+  show(`<div class="res"><p class="mu">第 ${n+1} 關　${esc(ST()[n].stage_title)}</p><div class="stars" role="img" aria-label="${st} 顆星">${[1,2,3].map(i=>i<=st?`<span style="animation-delay:${i*.15}s">★</span>`:"<s>★</s>").join("")}</div><h1>${fmtI(a)}</h1><p>${b}，答對 ${g.q.length-w.length} / ${g.q.length} 題</p>${un?`<p class="un">解鎖第 ${k+2} 組：第 ${(k+1)*T.group+1}–${(k+2)*T.group} 關</p>`:""}</div>
+  ${nx>=0?`<button class="main full" data-do="play" data-n="${nx}">挑戰第 ${nx+1} 關</button>`:""}<div class="row"><button data-do="play" data-n="${n}">再玩一次</button><button data-do="home">關卡地圖</button></div>${w.length?`<h3>這次答錯的題目</h3>${wrongList(w)}`:""}`)}
+function fail(){const n=g.n,w=wrongs();show(`<div class="res bad" role="alert"><p class="mu">第 ${n+1} 關　${esc(ST()[n].stage_title)}</p><h1>${fmtI("Da Capo！")}</h1><p>回到開頭，再試一次。先看看下面的解析，下次就會了。</p></div><button class="main full" data-do="play" data-n="${n}">重新挑戰第 ${n+1} 關</button><button class="full" data-do="home">關卡地圖</button><h3>這次答錯的題目</h3>${wrongList(w)}`)}
+function favDone(){const w=wrongs();show(`<div class="res"><h1>練習完成</h1><p>答對 ${g.q.length-w.length} / ${g.q.length} 題</p></div><button class="main full" data-do="fplay">再練一次</button><button class="full" data-do="favs">回到題目收藏</button>${w.length?`<h3>這次答錯的題目</h3>${wrongList(w)}`:""}`)}
+function badDone(){const w=wrongs();show(`<div class="res"><h1>練習完成</h1><p>答對 ${g.q.length-w.length} / ${g.q.length} 題，答對的已從錯題本移除。</p><p>錯題本還有 ${prog().bad.length} 題</p></div>${prog().bad.length?`<button class="main full" data-do="practice">繼續練習</button>`:""}<button class="full" data-do="home">關卡地圖</button>`)}
+
+/* ===== 題目收藏（三級） ===== */
+const LV=[["","未收藏"],["★","留意"],["★★","重要"],["★★★","必考"]];
+const lvOf=id=>prog().fav[id]?.lv||0;                       // lv 0 代表已移除，保留時間供跨裝置同步
+const setLv=(id,lv)=>{prog().fav[id]={lv,at:Date.now()}};
+const favBtns=id=>[1,2,3].map(l=>`<button data-do="fav" data-id="${id}" data-l="${l}" class="${lvOf(id)===l?"on":""}" aria-pressed="${lvOf(id)===l}"><span aria-hidden="true">${LV[l][0]}</span>${LV[l][1]}</button>`).join("");
+const favLb=id=>lvOf(id)?`已收藏在「${LV[lvOf(id)][1]}」，再按一次取消`:"收藏這題，選擇等級";
+const favRow=id=>`<div class="favs"><p class="lb">${favLb(id)}</p><div class="fav" role="group" aria-label="收藏等級">${favBtns(id)}</div></div>`;
+function fav(d,b){const l=+d.l,id=d.id,had=lvOf(id);setLv(id,had===l?0:l);save();
+  if(b.closest(".it-r")){const undo=had;drawFavs();return had===l?toast("已移除 1 題",()=>{setLv(id,undo);save();drawFavs()}):toast(`已改為「${LV[l][1]}」`)}
+  const w=b.closest(".favs");w.querySelector(".lb").textContent=favLb(id);w.querySelector(".fav").innerHTML=favBtns(id);w.querySelector(`[data-l="${l}"]`).focus({preventScroll:true})}
+let F={lv:0,cat:"",sort:"new",q:"",max:20,pick:null,open:""};
+const CN={Tempo:"速度",Dynamics:"力度",Technique:"技巧",Mood:"情緒",Navigation:"反覆",Modifiers:"修飾詞",Mixed:"複合"};
+const stageOf=id=>+id.match(/\d+/)[0];
+const favAll=()=>{const m=index(),f=prog().fav;return Object.keys(f).filter(k=>f[k].lv&&m.has(k)).map(k=>({q:m.get(k),...f[k]}))};
+function favList(){const k=F.q.trim().toLowerCase();const L=favAll().filter(x=>(!F.lv||x.lv===F.lv)&&(!F.cat||x.q.category===F.cat)&&(!k||(x.q.question_text+Object.values(x.q.options).join()+(x.q.terms||[]).join()).toLowerCase().includes(k)));
+  return L.sort(F.sort==="new"?(a,b)=>b.at-a.at:F.sort==="lv"?(a,b)=>b.lv-a.lv||b.at-a.at:F.sort==="miss"?(a,b)=>(prog().miss[b.q.id]||0)-(prog().miss[a.q.id]||0)||b.at-a.at:(a,b)=>a.q.id<b.q.id?-1:1)}
+function favs(){g=null;F.pick=null;const has=favAll().length;
+  show(head("題目收藏")+(has?`<div id="fs"></div><input id="fq" type="search" class="full" style="margin:0" placeholder="搜尋題目或答案" aria-label="搜尋收藏" autocomplete="off" value="${esc(F.q)}">
+<div class="sel2"><select id="fc" aria-label="類別"><option value="">全部類別</option>${[...new Set(favAll().map(x=>x.q.category))].map(k=>`<option value="${esc(k)}">${esc(CN[k]||k)}</option>`).join("")}</select><select id="fo" aria-label="排序"><option value="new">最近收藏</option><option value="lv">等級高到低</option><option value="stage">關卡順序</option><option value="miss">最常答錯</option></select></div>
+<div id="fl"></div>`:`<p class="c" style="margin:40px 0 10px">還沒有收藏的題目。</p><p class="c mu">答題後，在解析下方選「留意、重要、必考」其中一級，就會收進這裡。</p>`));
+  if(!has)return;$("#fc").value=F.cat;if($("#fc").value!==F.cat)$("#fc").value=F.cat="";$("#fo").value=F.sort;$("#fq").oninput=e=>{F.q=e.target.value;F.max=20;drawFavs()};$("#fc").onchange=e=>{F.cat=e.target.value;F.max=20;drawFavs()};$("#fo").onchange=e=>{F.sort=e.target.value;drawFavs()};drawFavs()}
+function drawFavs(){if(!$("#fl"))return favs();const A=favAll();if(!A.length)return favs();const L=favList(),P=F.pick;if(P)for(const id of [...P])if(!lvOf(id))P.delete(id);
+  $("#fs").innerHTML=`<div class="sum" role="group" aria-label="依等級篩選">${[0,1,2,3].map(l=>`<button data-do="flv" data-l="${l}" class="${F.lv===l?"on":""}" aria-pressed="${F.lv===l}">${l?LV[l][1]:"全部"}<b>${l?A.filter(x=>x.lv===l).length:A.length}</b></button>`).join("")}</div>`;
+  const S=L.slice(0,F.max);
+  $("#fl").innerHTML=(P?`<div class="row"><button data-do="fall">${L.length&&L.every(x=>P.has(x.q.id))?"取消全選":`全選 ${L.length} 題`}</button><button data-do="fpick">完成</button></div>`:`<div class="row"><button class="main" data-do="fplay" ${L.length?"":"disabled"}>${L.length>PER_PLAY?`隨機練習 ${PER_PLAY} 題`:`練習這 ${L.length} 題`}</button><button data-do="fpick" ${L.length?"":"disabled"}>批次管理</button></div>`)
+  +(S.map(({q,lv})=>{const on=P?.has(q.id),op=!P&&F.open===q.id,ms=prog().miss[q.id];return `<div class="it-r ${on?"sel":""}"><button class="it-h" data-do="frow" data-id="${q.id}" ${P?`aria-pressed="${on}"`:`aria-expanded="${op}"`}><span>${P?on?"☑":"☐":LV[lv][0]}</span><span>${fmt(q.question_text)}<small>第 ${stageOf(q.id)} 關　${CN[q.category]||q.category}　${LV[lv][1]}${ms?`　曾答錯 ${ms} 次`:""}</small></span></button>${op?`<div class="it-b"><p><b>✓ ${fmt(q.options[q.correct_answer])}</b></p><p>${fmt(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`:""}</div>`}).join("")||`<p class="c" style="margin:30px 0">沒有符合條件的題目。</p>`)
+  +(L.length>F.max?`<button class="full" data-do="fmore">顯示更多（還有 ${L.length-F.max} 題）</button>`:"")
+  +(P?`<div class="dock"><p>已選 ${P.size} 題，改為：</p><div class="fav">${[1,2,3].map(l=>`<button data-do="fset" data-l="${l}" ${P.size?"":"disabled"}><span aria-hidden="true">${LV[l][0]}</span>${LV[l][1]}</button>`).join("")}</div><button class="full" data-do="fset" data-l="0" ${P.size?"":"disabled"}>移除收藏</button></div>`:"")}
+function fset(l){const ids=[...F.pick],old=ids.map(i=>[i,lvOf(i)]);ids.forEach(i=>setLv(i,l));save();F.pick=new Set();const none=!favAll().length;if(none)favs();else drawFavs();
+  toast(l?`${ids.length} 題已改為「${LV[l][1]}」`:`已移除 ${ids.length} 題`,()=>{old.forEach(([i,v])=>setLv(i,v));save();$("#fl")?drawFavs():favs()})}
+function frow(id){if(F.pick)F.pick.has(id)?F.pick.delete(id):F.pick.add(id);else F.open=F.open===id?"":id;drawFavs();$(`.it-h[data-id="${id}"]`)?.focus({preventScroll:true})}
+let toT;function toast(m,undo){document.querySelector(".toast")?.remove();clearTimeout(toT);const o=document.createElement("div");o.className="toast";o.setAttribute("role","status");o.textContent=m;if(undo){const b=document.createElement("button");b.textContent="復原";b.onclick=()=>{o.remove();undo()};o.append(b)}document.body.append(o);toT=setTimeout(()=>o.remove(),undo?6000:2000)}
+const fplay=()=>{const q=mix(favList().map(x=>x.q)).slice(0,PER_PLAY);if(q.length){g={n:-1,q,k:0,log:[],mode:"fav"};ask()}};
+
+/* ===== 錯題本、術語手冊 ===== */
+const head=(t,b="home")=>`<div class="hd"><button data-do="${b}">‹ 返回</button><h2>${t}</h2><span class="sp"></span></div>`;
+function badbook(){const m=index(),L=prog().bad.map(i=>m.get(i)).filter(Boolean).reverse();
+  show(head("錯題本")+(L.length?`<button class="main full" data-do="practice">練習錯題（每次最多 ${PER_PLAY} 題）</button><p class="mu c">答對就會從錯題本移除，共 ${L.length} 題${L.length>40?"，以下列出最近 40 題":""}</p>${wrongList(L.slice(0,40))}`:`<p class="c" style="margin:40px 0">目前沒有錯題。闖關時答錯的題目會自動收進這裡。</p>`))}
+const CATS=[["","全部"],["Tempo","速度"],["Dynamics","力度"],["Technique","技巧"],["Mood","情緒"],["Navigation","反覆"],["Modifiers","修飾詞"]],CATS_H=[["","全部"],["P","人物"],["W","作品"],["T","名詞"],["I","樂器"],["S","樂派團體"],["B","著作"],["C","地點"]];let cat="",bmax=60;
+function book(){const h=T.id==="history";bmax=60;show(head(T.book)+`<input id="find" type="search" placeholder="搜尋原文、中文${h?"或說明":""}" aria-label="搜尋手冊" autocomplete="off"><div class="chips">${(h?CATS_H:CATS).map(([k,n])=>`<button data-do="cat" data-c="${k}" class="${k===cat?"on":""}" aria-pressed="${k===cat}">${n}</button>`).join("")}</div><div id="tl"></div>${h?"":'<p class="mu">BPM 為本題庫採用的參考區間。不同教材與節拍器的範圍略有出入，實際速度仍依樂曲而定。</p>'}`);$("#find").oninput=()=>{bmax=60;list()};list()}
+function list(){const f=$("#find").value.trim().toLowerCase(),h=T.id==="history",L=T.data.glossary.filter(t=>(!cat||t.cat===cat)&&(!f||(t.it+t.ab+t.zh+(t.ds||"")).toLowerCase().includes(f)));
+  const row=t=>h?`<details class="tm"><summary><b>${esc(t.it)}</b><span>${esc(t.zh)}</span></summary><div>${t.ab?`<p class="mu">${esc(t.ab)}</p>`:""}${t.ds.map(d=>`<p>${esc(d)}。</p>`).join("")}<p class="mu">出自第 ${t.lv} 關</p></div></details>`:`<details class="tm"><summary><b>${fmt(t.it)}${t.ab?` <small class="mu">${fmt(t.ab)}</small>`:""}</b><span>${fmt(t.zh.split("，")[0])}</span></summary><div><p>${sayBtn([t.it])}</p><p>${fmt(t.zh)}。</p><p>${fmt(t.m)}。</p><p>${fmt(t.x)}。</p>${t.bpm?`<p>參考速度：${t.bpm}</p>${beatBtn(t.beat)}`:""}</div></details>`;
+  const n=h?bmax:L.length;$("#tl").innerHTML=(L.slice(0,n).map(row).join("")||`<p class="c">找不到符合的條目</p>`)+(L.length>n?`<button class="full" data-do="bmore">顯示更多（還有 ${L.length-n} 條）</button>`:"")}
+
+/* ===== 設定 ===== */
+function settings(){const o=document.createElement("div"),back=document.activeElement,r=document.documentElement;o.className="mask";
+  o.innerHTML=`<div class="set" role="dialog" aria-modal="true" aria-label="遊戲設定"><div class="hd"><span class="sp" style="width:44px"></span><h2>遊戲設定</h2><button class="x" aria-label="關閉">×</button></div>${db.cur&&!$(".who")?`<h3><label for="pn">挑戰者名字</label></h3><form class="nr"><input id="pn" maxlength="12" autocomplete="off" value="${esc(db.cur)}"><button class="main">儲存</button></form><p class="nm" role="status"></p>`:""}<h3>外觀主題</h3><div class="sk">${SKINS.map(([k,n,a,b])=>`<button data-k="${k}"><span class="dot" style="background:linear-gradient(135deg,${a} 50%,${b} 50%)"></span>${n}</button>`).join("")}</div><h3>字體大小</h3><div class="fz">${[["std","標準"],["big","大"],["xl","特大"]].map(([k,n])=>`<button data-f="${k}">${n}</button>`).join("")}</div>${db.cur&&!$(".who")?'<button class="full" style="margin-top:16px" data-sw>切換挑戰者</button>':""}<p class="cr">音樂問答旅程 v1.0.0<br>© 2026 Jim Lin. All Rights Reserved.</p></div>`;
+  const mark=()=>o.querySelectorAll("[data-k],[data-f]").forEach(b=>{const on=b.dataset.k?b.dataset.k===r.dataset.skin:b.dataset.f===r.dataset.fs;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+  const close=()=>{o.remove();removeEventListener("keydown",key);back?.focus?.()},key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const B=[...o.querySelectorAll("button,input")],i=B.indexOf(document.activeElement);e.preventDefault();B[(i+(e.shiftKey?-1:1)+B.length)%B.length].focus()}};
+  o.onclick=e=>{const b=e.target.closest("button");if(e.target===o||b?.className==="x")return close();if(!b)return;if(b.dataset.k){r.dataset.skin=b.dataset.k;ls.set("mq_skin",b.dataset.k)}if(b.dataset.f){r.dataset.fs=b.dataset.f;ls.set("mq_fs",b.dataset.f)}if("sw"in b.dataset){close();login()}mark()};
+  const F=o.querySelector(".nr");if(F)F.onsubmit=e=>{e.preventDefault();const i=o.querySelector("#pn"),m=o.querySelector(".nm"),v=i.value.trim(),say=(t,bad)=>{m.textContent=t;m.className="nm"+(bad?" err":"")};
+    if(!v)return say("請輸入名字",1);if(v===db.cur)return say("名字沒有變更");if(Object.hasOwn(db.p,v))return say("這個名字已有其他挑戰者使用",1);
+    rename(v);i.value=v;say("✓ 已改名，進度都保留");if($(".topic"))topics();else if($(".grid"))home(page)};
+  addEventListener("keydown",key);document.body.append(o);mark();o.querySelector(".x").focus()}
+
+/* ===== 事件 ===== */
+const DO={settings,topics,home:()=>home(g&&g.n>=0?undefined:page),quit:()=>g.mode==="fav"?favs():g.mode==="bad"?(g=null,badbook()):home(g.n/PAGE|0),fav,favs,fplay,flv:d=>{F.lv=+d.l;F.max=20;drawFavs()},fpick:()=>{F.pick=F.pick?null:new Set();drawFavs()},fall:()=>{const L=favList(),all=L.every(x=>F.pick.has(x.q.id));L.forEach(x=>all?F.pick.delete(x.q.id):F.pick.add(x.q.id));drawFavs()},fset:d=>fset(+d.l),frow:d=>frow(d.id),fmore:()=>{F.max+=20;drawFavs()},next,practice,badbook,book,
+  pick:d=>{db.cur=players()[d.i];save();topics()},topic:d=>{T=TOPICS[d.i];F={lv:0,cat:"",sort:"new",q:"",max:20,pick:null,open:""};cat="";home()},page:d=>home(+d.n),play:d=>play(+d.n),ans:d=>answer(+d.i),beat:(d,b)=>beat(b),say:d=>speak([d.t]),bmore:()=>{bmax+=60;list()},cat:d=>{cat=d.c;bmax=60;app.querySelectorAll(".chips button").forEach(b=>{const on=b.dataset.c===cat;b.className=on?"on":"";b.setAttribute("aria-pressed",on)});list()}};
+app.addEventListener("click",e=>{const b=e.target.closest("[data-do]");if(b&&!b.disabled)DO[b.dataset.do](b.dataset,b)});
+addEventListener("keydown",e=>{if(document.querySelector(".mask")||!g||e.target.tagName==="INPUT")return;const i="1234".indexOf(e.key);if(i>=0&&!g.lock&&$(".op"))answer(i)});
+
+/* ===== 啟動（改版重新載入時接回作答進度） ===== */
+function start(s){if(!TOPICS.some(t=>t.data))return app.innerHTML='<p class="c">題庫載入失敗，請重新整理頁面。</p>';
+  if(!db.cur||!Object.hasOwn(db.p,db.cur))return login();
+  const t=s&&TOPICS.find(t=>t.id===s.t&&t.data);if(!t)return topics();T=t;
+  const q=(s.q||[]).map(i=>index().get(i));if(!q.length||q.some(x=>!x))return home();
+  g={n:s.n,mode:s.m,q,k:s.k,log:s.log.slice(0,s.k)};ask()}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({t:T?.id,...(g&&g.k<g.q.length&&$(".op")?{n:g.n,m:g.mode,q:g.q.map(x=>x.id),k:g.k,log:g.log}:{})}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
