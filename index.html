@@ -312,16 +312,25 @@ function list(){const f=$("#find").value.trim().toLowerCase(),h=T.id==="history"
   const n=h?bmax:L.length;$("#tl").innerHTML=(L.slice(0,n).map(row).join("")||`<p class="c">找不到符合的條目</p>`)+(L.length>n?`<button class="full" data-do="bmore">顯示更多（還有 ${L.length-n} 條）</button>`:"")}
 
 /* ===== 設定 ===== */
-// 更新：先抓最新檔案比對，內容相同就留在原畫面顯示「已是最新版本」；不同才重新載入，並回到原本的畫面
+// 更新：抓最新的三個檔案，版號與檔案內容都和「目前正在使用的」比對。
+// 都相同就留在原畫面；任何一項不同才重新載入，並回到原本的畫面，列出更新了什麼
+const BANKS=[["terms.js","TERMS_DATA","音樂術語題庫"],["history.js","HISTORY_DATA","西洋音樂史題庫"]];
+const bankOf=(t,k)=>{const i=t.indexOf("{",t.indexOf("window."+k));try{return JSON.parse(t.slice(i,t.lastIndexOf("}")+1))}catch(e){const w={};new Function("window",t)(w);return w[k]}}; // 題庫檔若手動改成非標準 JSON，改用執行方式讀取
+const verOf=t=>t.match(/音樂問答旅程 v(\d[\d.]*)/)?.[1]||"";
 async function update(b,m){b.disabled=true;m.textContent="檢查中…";const stop=t=>{m.textContent=t;b.disabled=false};
   if(navigator.onLine===false)return stop("目前沒有網路，請連線後再試");
-  let same=false;const get=async(u,cache)=>{const r=await fetch(u,{cache});if(!r.ok)throw 0;return r.text()};
-  try{const own=d=>[...d.querySelectorAll("script:not([src]),style")].map(e=>e.textContent.replace(/\r/g,"").trim()),now=new Set(own(document)),N=own(new DOMParser().parseFromString(await get(location.href.split("#")[0],"reload"),"text/html"));
-    same=N.length>1&&N.every(x=>now.has(x));
-    for(const u of ["terms.js","history.js"]){const old=await get(u,"force-cache"),neu=await get(u,"no-cache");if(old!==neu)same=false}}
-  catch(e){if(!window.claude)return stop("無法連線，請稍後再試")} // 在 Claude 內開啟時由平台提供最新版，直接重新載入
-  if(same)return stop("已是最新版本");
-  m.textContent="更新中…";try{sessionStorage.setItem("mq_up",JSON.stringify({t:T?.id,pg:page,login:!!$(".who")}))}catch(e){}
+  let diff=[],done=false;const get=async u=>{const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw 0;return r.text()};
+  try{const [html,...B]=await Promise.all([location.href.split("#")[0],...BANKS.map(x=>x[0])].map(get));
+    const own=d=>[...d.querySelectorAll("script:not([src]),style")].map(e=>e.textContent.replace(/\r/g,"").trim()).concat([...d.querySelectorAll("title,meta,link,script[src]")].map(e=>e.outerHTML)),now=new Set(own(document)),N=own(new DOMParser().parseFromString(html,"text/html"));
+    const v0=verOf(document.querySelector(".cr").textContent),v1=verOf(html);
+    if(v1&&v1!==v0)diff.push(`版本 v${v0} → v${v1}`);
+    if(N.length<2||!N.every(x=>now.has(x)))diff.push("網頁");
+    BANKS.forEach(([,k,n],i)=>{if(JSON.stringify(bankOf(B[i],k))!==JSON.stringify(window[k]))diff.push(n)});done=true}
+  catch(e){if(!window.claude)return stop("檢查失敗，請稍後再試");diff=[]} // 在 Claude 內開啟時由平台提供最新版，直接重新載入
+  if(done&&!diff.length)return stop("已是最新，版本與檔案都沒有變化");
+  m.textContent="更新中…";
+  try{await Promise.all([location.href.split("#")[0],...BANKS.map(x=>x[0])].map(u=>fetch(u,{cache:"reload"}).then(r=>r.arrayBuffer())))}catch(e){}
+  try{sessionStorage.setItem("mq_up",JSON.stringify({t:T?.id,pg:page,login:!!$(".who"),diff}))}catch(e){}
   location.reload()}
 function settings(){const o=document.createElement("div"),back=document.activeElement,r=document.documentElement;o.className="mask";
   o.innerHTML=`<div class="set" role="dialog" aria-modal="true" aria-label="遊戲設定"><div class="hd"><span class="sp" style="width:44px"></span><h2>遊戲設定</h2><button class="x" aria-label="關閉">×</button></div>${db.cur&&!$(".who")?`<h3><label for="pn">挑戰者名字</label></h3><form class="nr"><input id="pn" maxlength="12" autocomplete="off" value="${esc(db.cur)}"><button class="main">儲存</button></form><p class="nm" role="status"></p>`:""}<h3>外觀主題</h3><div class="sk">${SKINS.map(([k,n,a,b])=>`<button data-k="${k}"><span class="dot" style="background:linear-gradient(135deg,${a} 50%,${b} 50%)"></span>${n}</button>`).join("")}</div><h3>字體大小</h3><div class="fz">${[["std","標準"],["big","大"],["xl","特大"]].map(([k,n])=>`<button data-f="${k}">${n}</button>`).join("")}</div>${db.cur&&!$(".who")?'<button class="full" style="margin-top:16px" data-sw>切換挑戰者</button>':""}<p class="cr">音樂問答旅程 v1.0.0 <button class="up" data-up>更新</button><span class="ups" role="status"></span>© 2026 Jim Lin. All Rights Reserved.</p></div>`;
@@ -351,7 +360,7 @@ hot?.snapshot?.(()=>({t:T?.id,...(g&&g.k<g.q.length&&$(".op")?{n:g.n,m:g.mode,q:
 const boot=d=>{let u=null;try{u=JSON.parse(sessionStorage.getItem("mq_up"));sessionStorage.removeItem("mq_up")}catch(e){}
   if(!u||!TOPICS.some(t=>t.data))return start(d);
   if(u.login)login();else{start({t:u.t});if(T&&$(".grid"))home(Math.min(u.pg|0,Math.ceil(ST().length/PAGE)-1))}
-  settings();const m=document.querySelector(".ups");m.textContent="✓ 已更新完成";document.querySelector(".mask").scrollTop=1e4};
+  settings();const m=document.querySelector(".ups");m.textContent=u.diff?.length?`✓ 已更新：${u.diff.join("、")}`:"✓ 已重新載入";document.querySelector(".mask").scrollTop=1e4};
 hot?.ready?hot.ready(boot):boot(hot?.data);
 }
 </script></body></html>
