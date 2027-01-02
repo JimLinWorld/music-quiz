@@ -78,6 +78,7 @@ div.op{border:2px solid;padding:10px 14px;min-height:50px}.op>span{flex:1}.op em
 /* 收藏 */
 .fav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.fav button{padding:6px 2px;border-radius:12px;font-size:.88rem;line-height:1.25;text-align:center}.fav button span{display:block;color:var(--ref);letter-spacing:1px}
 .fav button.on,.chips .on{background:var(--sel);color:var(--sel-text);border-color:var(--title)!important}.fav button.on span{color:inherit}
+.tiles.t4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tiles.t4 button{margin:0}.rl{display:flex;gap:10px;width:100%;text-align:left;margin:7px 0;padding:10px 12px;line-height:1.5}.rl>b{flex:none;color:var(--ref);width:2.3em}.rl span{flex:1;min-width:0}.rl small{display:block;color:var(--text-muted);font-size:.8rem}
 .it-r{border:1px solid var(--border);border-radius:12px;background:var(--qcard);margin:8px 0;overflow:hidden}.it-r.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .it-h{display:flex;gap:10px;width:100%;text-align:left;border:0;border-radius:0;background:none;box-shadow:none;padding:10px 12px;line-height:1.5}.it-h>span:first-child{flex:none;color:var(--ref);width:2.9em;font-size:.86rem;line-height:1.75}.it-h>span:last-child{flex:1}.it-h small{display:block;color:var(--text-muted);font-size:.78rem}
 .it-b{padding:0 12px 12px;line-height:1.65}.it-b b{color:var(--good-text)}
@@ -102,11 +103,27 @@ div.op{border:2px solid;padding:10px 14px;min-height:50px}.op>span{flex:1}.op em
 .sk{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sk button{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:.9rem;text-align:left}.on{border-color:var(--accent)!important}.sk .on,.fz .on{box-shadow:0 0 0 2px var(--accent)}.dot{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid #8888}
 .ups{display:block;min-height:1.6em;color:var(--good-text)}.up{min-height:44px;padding:4px 16px;margin:0 0 4px 6px;font-size:.88rem;color:var(--text-main)}.cr{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--border);text-align:center;font-size:.8rem;line-height:1.6;color:var(--text-muted)}.nr{display:flex;gap:8px}.nr input{flex:1;font-size:max(16px,1rem)}.nm{min-height:1.4em;margin:4px 0 0;font-size:.84rem;color:var(--good-text)}.nm.err{color:var(--bad-head)}
 .fz{display:flex;gap:8px}.fz button{flex:1;padding:8px 2px}
+/* ===== 主題學習 ===== */
+
+.gl{display:grid;gap:8px;margin:10px 0}.gl button{display:flex;align-items:center;gap:12px;padding:9px 14px;text-align:left}.gl .n{flex:none;width:42px;height:42px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;font:700 1rem var(--serif);color:var(--ref)}.gl .t{flex:1}.gl .t b{display:block;font-family:var(--serif)}.gl small{display:block;color:var(--text-muted);font-size:.84rem}.gl .s{flex:none;color:var(--ref);font-size:.92rem;text-align:right}
+.gl .now{border:3px solid var(--accent)}.gl .dn .n{background:var(--ok-bg);border-color:var(--ok-line);color:var(--text-main)}.gl .ace .n{background:var(--accent);color:var(--accent-text)}.gl button:disabled{border-style:dashed;box-shadow:none;color:var(--text-muted)}.gl button:disabled .n{border-color:var(--border);color:var(--text-muted)}
+button.full small{display:block;font-weight:400;font-size:.82rem}
+svg.hp{height:.8em;width:2.3em;vertical-align:-.06em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+mark{background:var(--accent);color:var(--accent-text);border-radius:5px;padding:0 4px}.q .ask{display:block;font:400 .86rem/1.4 Huninn,"PingFang TC",sans-serif;color:var(--text-muted);margin-bottom:5px}
+.hx{border-left:4px solid var(--accent);background:var(--qcard);border-radius:8px;padding:8px 12px;margin:0 0 8px;line-height:1.6}.hx>b:first-child{color:var(--ref)}.hb{display:block;margin:0 auto 10px;padding:6px 20px;border-radius:99px;font-size:.92rem;box-shadow:none;border-color:var(--accent)}
+.wd{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 12px}.wd button{padding:8px 15px;font-size:1.08rem;min-height:48px}.wd .u{opacity:.25;box-shadow:none}.sl{min-height:78px;border:2px dashed var(--border);border-radius:14px;padding:11px;align-items:center}.sl button{border-color:var(--accent)}.sl.ok{border:2px solid var(--ok-line);background:var(--ok-bg)}.sl.no{border:2px solid var(--no-line);background:var(--no-bg)}
+.sg .sel{background:var(--sel);color:var(--sel-text);border-color:var(--title)}.wd .ok{background:var(--ok-bg);border-color:var(--ok-line)}.wd .no{background:var(--no-bg);border-color:var(--no-line)}
+.gc h3{margin:16px 0 6px;font-size:1rem;color:var(--ref)}.gc>p:first-child{line-height:1.7}.stp{display:grid;gap:6px}.stp div{display:flex;gap:10px;line-height:1.55}.stp i.no{flex:none;width:25px;height:25px;border-radius:50%;background:var(--accent);color:var(--accent-text);font:700 .88rem/25px var(--serif);text-align:center}.stp .sub{padding-left:16px}.stp .sub2{padding-left:38px}.stp em{flex:none;font-style:normal;color:var(--ref)}.stp span{flex:1}
+.f2{border:1px solid var(--border);border-radius:14px;padding:8px 12px;margin:7px 0;background:var(--qcard);display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}.fr{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end}.fr span{display:grid;justify-items:center;gap:2px}.fr small{font-size:.78rem;color:var(--text-muted)}.fr b{padding:4px 10px;border-radius:10px;border:2px solid var(--accent)}.fr em{font-style:normal;padding-bottom:6px}.f2 p{flex:1 1 9em;margin:0;line-height:1.45}.f2 p small{display:block;color:var(--text-muted)}
+.tb{width:100%;border-collapse:collapse}.tb th,.tb td{border:1px solid var(--border);padding:6px 5px;text-align:center;line-height:1.4}.tb th{color:var(--ref);font-size:.86rem;background:var(--qcard)}
+.er{border:2px solid var(--border);border-radius:12px;margin:7px 0;overflow:hidden}.er p{margin:0;padding:7px 12px;line-height:1.5}.er .no{background:var(--no-bg)}.er .yes{background:var(--ok-bg)}
+.gm .set{max-height:100%;display:flex;flex-direction:column}.gm .gc{flex:1 1 auto;min-height:0;overflow-y:auto;margin:0 -6px;padding:0 6px 6px}
 @media(orientation:landscape) and (max-height:560px){#app{max-width:900px}#app.qz{display:grid;grid-template:auto auto 1fr auto/1fr 1fr;column-gap:14px}#app>.qb,#app>.lv,#app>.nx{grid-column:1/-1}#app>.q{align-self:start}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head>
 <body><main id="app"><p class="c mu">題庫載入中…</p></main>
 <script src="terms.js"></script>
+<script src="terms-theme.js"></script>
 <script src="history.js"></script>
 <script>
 {
@@ -144,10 +161,11 @@ const STAFF=`<svg class="staff" viewBox="0 0 340 92" aria-hidden="true" fill="no
 let db={cur:"",at:0,p:{}};
 try{const d=JSON.parse(ls.get("mq1"));if(d&&d.p)db=d}catch(e){}
 let T=null,g=null,page=0;
-const prog=(t=T,n=db.cur)=>{const p=db.p[n]||(db.p[n]={});const d=p[t.id]||(p[t.id]={card:{},bad:[],miss:{}});if(!d.miss){d.miss={};for(const b of d.bad)d.miss[b]=1;delete d.seen}d.fav||={};return d};
+const prog=(t=T,n=db.cur)=>{const p=db.p[n]||(db.p[n]={});const d=p[t.id]||(p[t.id]={card:{},bad:[],miss:{}});if(!d.miss){d.miss={};for(const b of d.bad)d.miss[b]=1;delete d.seen}d.fav||={};d.th||={s:{},m:{},p:{},at:0};return d};
 let cloud=null,timer,busy=false;
 function save(){db.at=Date.now();ls.set("mq1",JSON.stringify(db));if(cloud){clearTimeout(timer);timer=setTimeout(sync,1500)}}
 function mergeTopics(P,Q,newer){for(const t in Q){const b=Q[t],a=P[t];if(!a){P[t]=b;continue}
+  if(b.th){a.th||={s:{},m:{},p:{},at:0};for(const k in b.th.s)a.th.s[k]=Math.max(a.th.s[k]||0,b.th.s[k]);Object.assign(a.th.p,b.th.p);if(b.th.at>a.th.at){a.th.m=b.th.m;a.th.at=b.th.at}} // 主題學習
   for(const k in b.card)if(!a.card[k]||b.card[k].stars>a.card[k].stars)a.card[k]=b.card[k];
   a.fav||={};for(const k in b.fav)if(!a.fav[k]||b.fav[k].at>a.fav[k].at)a.fav[k]=b.fav[k];
   a.miss||={};for(const k in b.miss)a.miss[k]=Math.max(a.miss[k]||0,b.miss[k]);if(newer)a.bad=b.bad||[]}}
@@ -185,7 +203,7 @@ function viaDevice(L,id){return new Promise((ok,no)=>{const v=itVoice();let i=0,
   setTimeout(one,40)})}
 async function viaClaude(L){const lines=L.map(t=>({text:t+".",id:t,rate:.85}));try{await tts.speak(lines.map(l=>({...l,language:"it"})))}catch(e){if(/viewer_stopped|replaced|stopped|not_granted|busy|rate/.test(e?.code||""))throw e;await tts.speak(lines)}}
 async function speak(L){L=[...new Set(L)].filter(Boolean);stopBeat();hush();if(!L.length)return;const id=run;
-  const say=m=>{const n=$("#vm");if(n&&id===run)n.textContent=m};say("");
+  const say=m=>{const n=document.querySelector(".gv")||$("#vm");if(n&&id===run)n.textContent=m};say("");
   try{if(!synBad&&(itVoice()||!tts)){try{await viaDevice(L,id)}catch(e){if(id!==run)return;if(!tts)throw e;synBad=true;await viaClaude(L)}}else if(tts)await viaClaude(L);else throw new Error("none")}
   catch(e){say("這個裝置目前無法播放發音，請確認音量，或改用 Safari、Chrome 開啟。")}
   if(id===run)light(null)}
@@ -211,14 +229,14 @@ $("form").onsubmit=e=>{e.preventDefault();const n=$("#nm").value.trim();if(!n)re
 const passed=p=>Object.keys(p.card).length,starSum=p=>Object.values(p.card).reduce((a,c)=>a+c.stars,0);
 function topics(){T=null;g=null;if(!Object.hasOwn(db.p,db.cur))return login();
 show(`<div class="plate"><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">挑戰者</span><h1>${esc(db.cur)}</h1>${STAFF}<p class="mu">選擇主題，各主題的進度各自獨立</p></div>
-${TOPICS.map((t,i)=>{const s=t.data?.stages,p=s&&prog(t);return `<button class="topic" data-do="topic" data-i="${i}" ${s?"":"disabled"}><div class="top"><span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" aria-hidden="true">${t.icon}</svg></span><div><h2>${t.name}</h2><span class="mu">${t.desc}</span></div></div>${s?`<div class="bar"><i style="width:${passed(p)/s.length*100}%"></i></div><span class="mu">已過 ${passed(p)} / ${s.length} 關　★ ${starSum(p)}</span>`:""}</button>`}).join("")}`)}
+${TOPICS.map((t,i)=>{const s=t.data?.stages,p=s&&prog(t);return `<button class="topic" data-do="topic" data-i="${i}" ${s?"":"disabled"}><div class="top"><span class="em"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" aria-hidden="true">${t.icon}</svg></span><div><h2>${t.name}</h2><span class="mu">${t.desc}</span></div></div>${t.id==="terms"&&window.TERMS_THEME?(()=>{const n=Object.values(p.th.s).reduce((a,b)=>a+b,0),m=TERMS_THEME.topics.length*3;return `<div class="bar"><i style="width:${n/m*100}%"></i></div><span class="mu">${m/3} 個主題　★ ${n} / ${m}</span>`})():s?`<div class="bar"><i style="width:${passed(p)/s.length*100}%"></i></div><span class="mu">已過 ${passed(p)} / ${s.length} 關　★ ${starSum(p)}</span>`:""}</button>`}).join("")}`)}
 
 /* ===== 關卡地圖 ===== */
 const ST=()=>T.data.stages,grpDone=(p,k)=>ST().slice(k*T.group,k*T.group+T.group).every((s,j)=>p.card[k*T.group+j]);
 const open=(p,n)=>n<T.group||grpDone(p,(n/T.group|0)-1)||!!p.card[n];
 const isBoss=n=>T.boss(n);
 function nextOpen(p){for(let n=0;n<ST().length;n++)if(!p.card[n]&&open(p,n))return n;return -1}
-function home(pg){g=null;const p=prog(),N=ST().length,nx=nextOpen(p);page=typeof pg==="number"?pg:(nx<0?0:nx)/PAGE|0;const s=page*PAGE;
+function home(pg){if(thOn())return gHome();g=null;const p=prog(),N=ST().length,nx=nextOpen(p);page=typeof pg==="number"?pg:(nx<0?0:nx)/PAGE|0;const s=page*PAGE;
 let h=`<div class="plate"><button class="ic l" data-do="topics" aria-label="回到主題選單">‹</button><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">${esc(db.cur)} 的挑戰</span><h1 style="font-size:1.4rem">${T.name}</h1><p>已過 <b>${passed(p)}</b> / ${N} 關　★ <b>${starSum(p)}</b></p></div>
 ${nx<0?`<p class="un c">${N} 關全部通過！Bravissimo！</p>`:`<button class="main full go" data-do="play" data-n="${nx}">開始挑戰　第 ${nx+1} 關<small>${esc(ST()[nx].stage_title)}</small></button>`}
 <div class="pg"><button data-do="page" data-n="${page-1}" ${page?"":"disabled"} aria-label="前 10 關">◀</button><p><b>第 ${s+1}–${Math.min(N,s+PAGE)} 關</b><small class="mu">${T.tier[page]||""}</small></p><button data-do="page" data-n="${page+1}" ${s+PAGE<N?"":"disabled"} aria-label="後 10 關">▶</button></div>`;
@@ -258,7 +276,7 @@ function answer(i){if(g.lock)return;g.lock=true;g.t=performance.now();const x=g.
 function next(){if(!g.lock||performance.now()-g.t<400)return; // 防止連點「確認」直接跳過解析
   if(g.mode==="stage"&&lost()>=H())return fail();if(++g.k<g.q.length)return ask();g.mode==="stage"?win():g.mode==="fav"?favDone():badDone()}
 const wrongs=()=>g.q.filter((_,i)=>g.log[i]&&!g.log[i].ok);
-const wrongList=L=>L.map(q=>`<div class="wr"><p>${fmt(q.question_text)}</p><p><b>✓ ${fmt(q.options[q.correct_answer])}</b>${prog().miss[q.id]?`　<span class="mu">累計答錯 ${prog().miss[q.id]} 次</span>`:""}</p><p class="mu">${fmt(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`).join("");
+const wrongList=L=>L.map(q=>`<div class="wr"><p>${ft(q)(q.question_text)}</p><p><b>✓ ${ft(q)(q.options[q.correct_answer])}</b>${prog().miss[q.id]?`　<span class="mu">累計答錯 ${prog().miss[q.id]} 次</span>`:""}</p><p class="mu">${ft(q)(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`).join("");
 function win(){const p=prog(),n=g.n,st=3-lost(),k=n/T.group|0,was=grpDone(p,k);if(!p.card[n]||p.card[n].stars<st)p.card[n]={stars:st,at:Date.now()};save();
   const un=!was&&grpDone(p,k)&&(k+1)*T.group<ST().length,nx=nextOpen(p),w=wrongs(),[a,b]=[["Bene！","過關了，再練熟一點"],["Bravo！","表現很棒"],["Bravissimo！","全部答對，完美演出"]][st-1];
   show(`<div class="res"><p class="mu">第 ${n+1} 關　${esc(ST()[n].stage_title)}</p><div class="stars" role="img" aria-label="${st} 顆星">${[1,2,3].map(i=>i<=st?`<span style="animation-delay:${i*.15}s">★</span>`:"<s>★</s>").join("")}</div><h1>${fmtI(a)}</h1><p>${b}，答對 ${g.q.length-w.length} / ${g.q.length} 題</p>${un?`<p class="un">解鎖第 ${k+2} 組：第 ${(k+1)*T.group+1}–${(k+2)*T.group} 關</p>`:""}</div>
@@ -280,26 +298,32 @@ function fav(d,b){const l=+d.l,id=d.id,had=lvOf(id);setLv(id,had===l?0:l);save()
 let F={lv:0,cat:"",sort:"new",q:"",max:20,pick:null,open:""};
 const CN={Tempo:"速度",Dynamics:"力度",Technique:"技巧",Mood:"情緒",Navigation:"反覆",Modifiers:"修飾詞",Mixed:"複合"};
 const stageOf=id=>+id.match(/\d+/)[0];
-const favAll=()=>{const m=index(),f=prog().fav;return Object.keys(f).filter(k=>f[k].lv&&m.has(k)).map(k=>({q:m.get(k),...f[k]}))};
+// 主題學習的題目轉成和關卡題相同的欄位，共用同一份收藏；編號為 t主題/題號
+const TCAT=["Dynamics","Tempo","Technique","Mood","Navigation","Modifiers","Mixed"],tid=(t,n)=>`t${t}/${String(n).padStart(2,"0")}`,ft=q=>q.th?mk:fmt;
+let TIDX=null;const thIndex=()=>!TH()?new Map():TIDX||=new Map(TH().topics.flatMap(t=>t.q.map((q,n)=>{let s=q.s,o=q.o;
+  if(q.y==="E"){s=`找出寫錯的地方：${q.p.join("")}`;o=[`${q.p[q.e]} → ${q.r}`]}
+  if(q.y==="O"){const w=[...q.w].sort();if(w.join()===q.w.join())w.reverse();s=`${q.s}（${w.join("、")}）`;o=[q.w.join("　")]}
+  const k=t.k[q.k][2],id=tid(t.id,n);return [id,{id,th:t.id,n,question_text:s,options:{...o},correct_answer:"0",explanation:q.z,category:TCAT[gLv(t.id)-1],terms:k?[k]:[]}]})));
+const favAll=()=>{const m=index(),h=thIndex(),f=prog().fav;return Object.keys(f).filter(k=>f[k].lv&&(m.has(k)||h.has(k))).map(k=>({q:m.get(k)||h.get(k),...f[k]}))};
 function favList(){const k=F.q.trim().toLowerCase();const L=favAll().filter(x=>(!F.lv||x.lv===F.lv)&&(!F.cat||x.q.category===F.cat)&&(!k||(x.q.question_text+Object.values(x.q.options).join()+(x.q.terms||[]).join()).toLowerCase().includes(k)));
   return L.sort(F.sort==="new"?(a,b)=>b.at-a.at:F.sort==="lv"?(a,b)=>b.lv-a.lv||b.at-a.at:F.sort==="miss"?(a,b)=>(prog().miss[b.q.id]||0)-(prog().miss[a.q.id]||0)||b.at-a.at:(a,b)=>a.q.id<b.q.id?-1:1)}
-function favs(){g=null;F.pick=null;const has=favAll().length;
+function favs(){g=null;Q=null;F.pick=null;const has=favAll().length;
   show(head("題目收藏")+(has?`<div id="fs"></div><input id="fq" type="search" class="full" style="margin:0" placeholder="搜尋題目或答案" aria-label="搜尋收藏" autocomplete="off" value="${esc(F.q)}">
-<div class="sel2"><select id="fc" aria-label="類別"><option value="">全部類別</option>${[...new Set(favAll().map(x=>x.q.category))].map(k=>`<option value="${esc(k)}">${esc(CN[k]||k)}</option>`).join("")}</select><select id="fo" aria-label="排序"><option value="new">最近收藏</option><option value="lv">等級高到低</option><option value="stage">關卡順序</option><option value="miss">最常答錯</option></select></div>
+<div class="sel2"><select id="fc" aria-label="類別"><option value="">全部類別</option>${[...new Set(favAll().map(x=>x.q.category))].map(k=>`<option value="${esc(k)}">${esc(CN[k]||k)}</option>`).join("")}</select><select id="fo" aria-label="排序"><option value="new">最近收藏</option><option value="lv">等級高到低</option><option value="stage">${TH()?"主題順序":"關卡順序"}</option><option value="miss">最常答錯</option></select></div>
 <div id="fl"></div>`:`<p class="c" style="margin:40px 0 10px">還沒有收藏的題目。</p><p class="c mu">答題後，在解析下方選「留意、重要、必考」其中一級，就會收進這裡。</p>`));
   if(!has)return;$("#fc").value=F.cat;if($("#fc").value!==F.cat)$("#fc").value=F.cat="";$("#fo").value=F.sort;$("#fq").oninput=e=>{F.q=e.target.value;F.max=20;drawFavs()};$("#fc").onchange=e=>{F.cat=e.target.value;F.max=20;drawFavs()};$("#fo").onchange=e=>{F.sort=e.target.value;drawFavs()};drawFavs()}
 function drawFavs(){if(!$("#fl"))return favs();const A=favAll();if(!A.length)return favs();const L=favList(),P=F.pick;if(P)for(const id of [...P])if(!lvOf(id))P.delete(id);
   $("#fs").innerHTML=`<div class="sum" role="group" aria-label="依等級篩選">${[0,1,2,3].map(l=>`<button data-do="flv" data-l="${l}" class="${F.lv===l?"on":""}" aria-pressed="${F.lv===l}">${l?LV[l][1]:"全部"}<b>${l?A.filter(x=>x.lv===l).length:A.length}</b></button>`).join("")}</div>`;
   const S=L.slice(0,F.max);
   $("#fl").innerHTML=(P?`<div class="row"><button data-do="fall">${L.length&&L.every(x=>P.has(x.q.id))?"取消全選":`全選 ${L.length} 題`}</button><button data-do="fpick">完成</button></div>`:`<div class="row"><button class="main" data-do="fplay" ${L.length?"":"disabled"}>${L.length>PER_PLAY?`隨機練習 ${PER_PLAY} 題`:`練習這 ${L.length} 題`}</button><button data-do="fpick" ${L.length?"":"disabled"}>批次管理</button></div>`)
-  +(S.map(({q,lv})=>{const on=P?.has(q.id),op=!P&&F.open===q.id,ms=prog().miss[q.id];return `<div class="it-r ${on?"sel":""}"><button class="it-h" data-do="frow" data-id="${q.id}" ${P?`aria-pressed="${on}"`:`aria-expanded="${op}"`}><span>${P?on?"☑":"☐":LV[lv][0]}</span><span>${fmt(q.question_text)}<small>第 ${stageOf(q.id)} 關　${CN[q.category]||q.category}　${LV[lv][1]}${ms?`　曾答錯 ${ms} 次`:""}</small></span></button>${op?`<div class="it-b"><p><b>✓ ${fmt(q.options[q.correct_answer])}</b></p><p>${fmt(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`:""}</div>`}).join("")||`<p class="c" style="margin:30px 0">沒有符合條件的題目。</p>`)
+  +(S.map(({q,lv})=>{const on=P?.has(q.id),op=!P&&F.open===q.id,ms=prog().miss[q.id];return `<div class="it-r ${on?"sel":""}"><button class="it-h" data-do="frow" data-id="${q.id}" ${P?`aria-pressed="${on}"`:`aria-expanded="${op}"`}><span>${P?on?"☑":"☐":LV[lv][0]}</span><span>${ft(q)(q.question_text)}<small>${q.th?`主題 ${q.th} ${gTop(q.th).t}`:`${TH()?"舊關卡 ":""}第 ${stageOf(q.id)} 關`}　${CN[q.category]||q.category}　${LV[lv][1]}${ms?`　曾答錯 ${ms} 次`:""}</small></span></button>${op?`<div class="it-b"><p><b>✓ ${ft(q)(q.options[q.correct_answer])}</b></p><p>${ft(q)(q.explanation)}</p>${termRow(q)}${favRow(q.id)}</div>`:""}</div>`}).join("")||`<p class="c" style="margin:30px 0">沒有符合條件的題目。</p>`)
   +(L.length>F.max?`<button class="full" data-do="fmore">顯示更多（還有 ${L.length-F.max} 題）</button>`:"")
   +(P?`<div class="dock"><p>已選 ${P.size} 題，改為：</p><div class="fav">${[1,2,3].map(l=>`<button data-do="fset" data-l="${l}" ${P.size?"":"disabled"}><span aria-hidden="true">${LV[l][0]}</span>${LV[l][1]}</button>`).join("")}</div><button class="full" data-do="fset" data-l="0" ${P.size?"":"disabled"}>移除收藏</button></div>`:"")}
 function fset(l){const ids=[...F.pick],old=ids.map(i=>[i,lvOf(i)]);ids.forEach(i=>setLv(i,l));save();F.pick=new Set();const none=!favAll().length;if(none)favs();else drawFavs();
   toast(l?`${ids.length} 題已改為「${LV[l][1]}」`:`已移除 ${ids.length} 題`,()=>{old.forEach(([i,v])=>setLv(i,v));save();$("#fl")?drawFavs():favs()})}
 function frow(id){if(F.pick)F.pick.has(id)?F.pick.delete(id):F.pick.add(id);else F.open=F.open===id?"":id;drawFavs();$(`.it-h[data-id="${id}"]`)?.focus({preventScroll:true})}
 let toT;function toast(m,undo){document.querySelector(".toast")?.remove();clearTimeout(toT);const o=document.createElement("div");o.className="toast";o.setAttribute("role","status");o.textContent=m;if(undo){const b=document.createElement("button");b.textContent="復原";b.onclick=()=>{o.remove();undo()};o.append(b)}document.body.append(o);toT=setTimeout(()=>o.remove(),undo?6000:2000)}
-const fplay=()=>{const q=mix(favList().map(x=>x.q)).slice(0,PER_PLAY);if(q.length){g={n:-1,q,k:0,log:[],mode:"fav"};ask()}};
+const fplay=()=>{const q=mix(favList().map(x=>x.q)).slice(0,PER_PLAY);if(!q.length)return;if(q.some(x=>x.th))return gGo({m:"fav",q:q.map(x=>x.th?gMake(x.th,x.n):gWrap(x))});g={n:-1,q,k:0,log:[],mode:"fav"};ask()};
 
 /* ===== 錯題本、術語手冊 ===== */
 const head=(t,b="home")=>`<div class="hd"><button data-do="${b}">‹ 返回</button><h2>${t}</h2><span class="sp"></span></div>`;
@@ -308,18 +332,123 @@ function badbook(){const m=index(),L=prog().bad.map(i=>m.get(i)).filter(Boolean)
 const CATS=[["","全部"],["Tempo","速度"],["Dynamics","力度"],["Technique","技巧"],["Mood","情緒"],["Navigation","反覆"],["Modifiers","修飾詞"]],CATS_H=[["","全部"],["P","人物"],["W","作品"],["T","名詞"],["I","樂器"],["S","樂派團體"],["B","著作"],["C","地點"]];let cat="",bmax=60;
 function book(){const h=T.id==="history";bmax=60;show(head(T.book)+`<input id="find" type="search" placeholder="搜尋原文、中文${h?"或說明":""}" aria-label="搜尋手冊" autocomplete="off"><div class="chips">${(h?CATS_H:CATS).map(([k,n])=>`<button data-do="cat" data-c="${k}" class="${k===cat?"on":""}" aria-pressed="${k===cat}">${n}</button>`).join("")}</div><div id="tl"></div>${h?"":'<p class="mu">BPM 為本題庫採用的參考區間。不同教材與節拍器的範圍略有出入，實際速度仍依樂曲而定。</p>'}`);$("#find").oninput=()=>{bmax=60;list()};list()}
 function list(){const f=$("#find").value.trim().toLowerCase(),h=T.id==="history",L=T.data.glossary.filter(t=>(!cat||t.cat===cat)&&(!f||(t.it+t.ab+t.zh+(t.ds||"")).toLowerCase().includes(f)));
-  const row=t=>h?`<details class="tm"><summary><b>${esc(t.it)}</b><span>${esc(t.zh)}</span></summary><div>${t.ab?`<p class="mu">${esc(t.ab)}</p>`:""}${t.ds.map(d=>`<p>${esc(d)}。</p>`).join("")}<p class="mu">出自第 ${t.lv} 關</p></div></details>`:`<details class="tm"><summary><b>${fmt(t.it)}${t.ab?` <small class="mu">${fmt(t.ab)}</small>`:""}</b><span>${fmt(t.zh.split("，")[0])}</span></summary><div><p>${sayBtn([t.it])}</p><p>${fmt(t.zh)}。</p><p>${fmt(t.m)}。</p><p>${fmt(t.x)}。</p>${t.bpm?`<p>參考速度：${t.bpm}</p>${beatBtn(t.beat)}`:""}</div></details>`;
+  const row=t=>h?`<details class="tm"><summary><b>${esc(t.it)}</b><span>${esc(t.zh)}</span></summary><div>${t.ab?`<p class="mu">${esc(t.ab)}</p>`:""}${t.ds.map(d=>`<p>${esc(d)}。</p>`).join("")}<p class="mu">出自第 ${t.lv} 關</p></div></details>`:`<details class="tm"><summary><b>${fmt(t.it)}${t.ab?` <small class="mu">${fmt(t.ab)}</small>`:""}</b><span>${fmt(t.zh.split("，")[0])}</span></summary><div><p>${sayBtn([t.it])}</p><p>${fmt(t.zh)}。</p><p>${fmt(t.m)}。</p><p>${fmt(t.x)}。</p>${t.bpm?`<p>參考速度：${t.bpm}</p>${beatBtn(t.beat)}`:""}${gOf(t.it)?`<button class="full" data-do="gpage" data-t="${gOf(t.it)}">看重點卡　${gOf(t.it)} ${gTop(gOf(t.it)).t}</button>`:""}</div></details>`;
   const n=h?bmax:L.length;$("#tl").innerHTML=(L.slice(0,n).map(row).join("")||`<p class="c">找不到符合的條目</p>`)+(L.length>n?`<button class="full" data-do="bmore">顯示更多（還有 ${L.length-n} 條）</button>`:"")}
 
+/* ===== 主題學習：重點卡 → 三顆星（每星 10 題，提示逐步減少）→ 依觀念複習。題庫在 terms-theme.js ===== */
+const TH=()=>T?.id==="terms"?window.TERMS_THEME:null,thOn=()=>!!TH();
+const GSTAR=[["認識規則","有重點卡和兩段提示"],["靈活變化","只有第一段提示"],["獨立作答","沒有提示"]];
+let Q=null;
+const gTop=id=>TH().topics.find(t=>t.id===id),gLv=id=>+id.split("-")[0],gIds=l=>TH().topics.filter(t=>gLv(t.id)===l).map(t=>t.id),th=()=>prog().th,gSt=id=>th().s[id]||0,gKey=q=>q.t+":"+q.k;
+const gSave=()=>{th().at=Date.now();save()};
+const gStat=l=>{const I=gIds(l),st=I.reduce((a,i)=>a+gSt(i),0);return {n:I.length,st,all:I.length>0&&I.every(i=>gSt(i)===3),ok:I.length>0&&(!!th().p[l]||I.every(i=>gSt(i)>0))}};
+const gNext=l=>gIds(l).find(i=>!gSt(i))||gIds(l).find(i=>gSt(i)<3); // 先讓每個主題都有 1 星，再補滿
+const gMiss=()=>Object.keys(th().m).filter(k=>{const [t,c]=k.split(":");return th().m[k]>0&&gTop(t)?.k[c]});
+const HPN=d=>`<svg class="hp" viewBox="0 0 46 16" role="img" aria-label="${d?"漸弱":"漸強"}符號"><path d="${d?"M3 2 43 8 3 14":"M43 2 3 8l40 6"}"/></svg>`;
+// 文字格式：**粗體**、{<} {>} 漸強漸弱符號、\u0001…\u0002 標亮線索
+const mk=s=>fmtI(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\{&lt;\}/g,HPN(0)).replace(/\{&gt;\}/g,HPN(1)).replace(/\u0001/g,"<mark>").replace(/\u0002/g,"</mark>");
+function gMark(s,h){if(!h)return mk(s);const m=new RegExp("(^|[^A-Za-z])"+h.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![A-Za-z])").exec(s),i=m?m.index+m[1].length:s.indexOf(h);return i<0?mk(s):mk(s.slice(0,i)+"\u0001"+h+"\u0002"+s.slice(i+h.length))}
+function gHome(){g=null;Q=null;const n=gMiss().length,A=TH().topics;
+  show(`<div class="plate"><button class="ic l" data-do="topics" aria-label="回到主題選單">‹</button><button class="ic r" data-do="settings" aria-label="設定">⚙</button><span class="tag">${esc(db.cur)} 的挑戰</span><h1 style="font-size:1.4rem">${T.name}</h1><p>★ <b>${A.reduce((a,t)=>a+gSt(t.id),0)}</b> / ${A.length*3}</p></div>
+<div class="tiles t4"><button data-do="book">${T.book}<b>${T.data.glossary.length} ${T.unit}</b></button><button data-do="gcards">重點卡總覽<b>${A.length} 張</b></button><button data-do="gbook">觀念複習<b>${n} 個</b></button><button data-do="favs">題目收藏<b>${favAll().length} 題</b></button></div><div class="gl">${TH().levels.map(([t,m],i)=>{const l=i+1,s=gStat(l);return s.n?`<button data-do="glevel" data-n="${l}" class="${s.all?"ace":s.ok?"dn":"now"}"><span class="n">${s.all?"★":s.ok?"✓":l}</span><span class="t"><b>${t}</b><small>Level ${l}　${s.n} 個主題</small></span><span class="s">${s.all?"<small>精熟</small>":s.ok?"<small>已通過</small>":""}★ ${s.st} / ${s.n*3}</span></button>`:`<button disabled><span class="n">${l}</span><span class="t"><b>${t}</b><small>Level ${l}　預計 ${m} 個主題</small></span><span class="s"><small>籌備中</small></span></button>`}).join("")}</div>`)}
+function gLevel(l){g=null;Q=null;const s=gStat(l),nx=gNext(l);show(head(`Level ${l}`)+`<p class="c">${TH().levels[l-1][0]}　<span class="mu">★ ${s.st} / ${s.n*3}</span>${s.all?"　<b>精熟</b>":s.ok?"　<b>已通過</b>":""}</p>
+${nx?`<button class="main full go" data-do="gplay" data-t="${nx}" data-p="${gSt(nx)}">${gSt(nx)?"繼續":"開始"}　${nx} ${gTop(nx).t}<small>第 ${gSt(nx)+1} 星：${GSTAR[gSt(nx)][1]}</small></button>`:`<p class="un c">這個 Level 的星星全部拿滿了！</p>${gIds(l+1).length?`<button class="main full" data-do="glevel" data-n="${l+1}">前往 Level ${l+1}　${TH().levels[l][0]}</button>`:""}`}
+<div class="gl">${gIds(l).map(i=>{const t=gTop(i),k=gSt(i);return `<button data-do="gtopic" data-t="${i}" class="${k===3?"ace":k?"dn":""} ${i===nx?"now":""}" aria-label="${i} ${t.t}，${k} 顆星"><span class="n">${i}</span><span class="t"><b>${t.t}</b><small>${mk(t.e)}</small></span><span class="s" aria-hidden="true">${star(k)}</span></button>`}).join("")}</div>
+${s.all?"":th().p[l]?'<p class="mu c">跳級測驗已通過</p>':`<button class="full" data-do="gtest" data-n="${l}">都會了？挑戰跳級測驗<small>10 題全對，這個 Level 直接通過</small></button>`}<p class="mu c">每次 3 顆心，答對 8 題以上點亮一顆星。<br>1 顆星算通過，3 顆星是精熟。</p>`)}
+
+// 觀念清單：不熟的排前面，點開看重點、聽發音，也可以只練這一個
+let gOpen="";
+function gBook(){g=null;Q=null;const M=th().m,A=TH().topics.map(t=>t.id),K=gMiss().sort((a,b)=>M[b]-M[a]||A.indexOf(a.split(":")[0])-A.indexOf(b.split(":")[0]));
+  show(head("觀念複習")+(K.length?`<button class="main full" data-do="greview">開始複習（每次最多 10 題）</button><p class="mu c">用同觀念的題目練習，答對夠次數就會移除，共 ${K.length} 個觀念</p>${K.map(k=>{const [t,c]=k.split(":"),T1=gTop(t),[n,d,w]=T1.k[c],op=gOpen===k;return `<div class="it-r"><button class="it-h" data-do="gfold" data-k="${k}" aria-expanded="${op}"><span>×${M[k]}</span><span>${mk(n)}<small>主題 ${t} ${T1.t}　再答對 ${M[k]} 次移除</small></span></button>${op?`<div class="it-b"><p>${mk(d)}</p>${w?`<div class="terms">${sayBtn(w)}</div><p id="vm" class="mu c" role="status"></p>`:""}<div class="row"><button class="main" data-do="greview" data-k="${k}">只練這個</button><button data-do="gcard" data-t="${t}">看重點卡</button></div></div>`:""}</div>`}).join("")}`:`<p class="c" style="margin:40px 0 10px">目前沒有不熟的觀念。</p><p class="c mu">主題學習答錯時，那一題的觀念會自動收進這裡。</p>`))}
+
+// 重點卡總覽：依 Level 篩選，點開後可翻上一張、下一張
+let gcL=0;
+function gCards(){g=null;Q=null;const A=TH().topics,L=[...new Set(A.map(t=>gLv(t.id)))];
+  show(head("重點卡總覽")+`<div class="chips">${[0,...L].map(l=>`<button data-do="gcf" data-l="${l}" class="${gcL===l?"on":""}" aria-pressed="${gcL===l}">${l?TH().levels[l-1][0]:"全部"}</button>`).join("")}</div>${L.filter(l=>!gcL||l===gcL).map(l=>`<h3>Level ${l}　${TH().levels[l-1][0]}</h3>${gIds(l).map(i=>{const t=gTop(i);return `<button class="rl" data-do="gpage" data-t="${i}"><b>${i}</b><span>${t.t}<small>${mk(t.e)}</small></span></button>`}).join("")}`).join("")}`)}
+const gPage=id=>{const A=TH().topics.map(t=>t.id),i=A.indexOf(id),b=(j,n)=>`<button data-do="gpage" data-t="${A[j]||""}" ${A[j]?"":"disabled"}>${n}</button>`;gShow(id,`<div class="row">${b(i-1,"‹ 上一張")}<button class="main" data-do="gtopic" data-t="${id}">去練習</button>${b(i+1,"下一張 ›")}</div>`)};
+// 術語手冊的條目對應到重點卡
+const gNm=s=>s.replace(/（.*/,"").trim().toLowerCase();let gTM=null;
+const gOf=it=>{if(!TH())return "";if(!gTM){gTM={};for(const t of TH().topics)for(const n of [...Object.values(t.k).map(k=>k[2]?.[0]),...t.f.map(f=>f[1])])if(n)gTM[gNm(n)]||=t.id}const k=gNm(it);return gTM[k]||gTM[k.replace("d.c.","da capo").replace("d.s.","dal segno")]||""};
+
+/* 對話框與重點卡 */
+function gModal(title,html,btn=""){stopBeat();hush();const o=document.createElement("div"),back=document.activeElement;o.className="mask gm";o.innerHTML=`<div class="set" role="dialog" aria-modal="true" aria-label="${esc(title)}"><div class="hd"><span class="sp" style="width:44px"></span><h2>${esc(title)}</h2><button class="x" aria-label="關閉">×</button></div><div class="gc">${html}<p class="gv mu c" role="status"></p></div>${btn}</div>`;
+  const close=()=>{hush();o.remove();removeEventListener("keydown",key);if(back?.isConnected)back.focus({preventScroll:true})},key=e=>{if(e.key==="Escape")close();if(e.key==="Tab"){const B=[...o.querySelectorAll("button:not(:disabled)")],i=B.indexOf(document.activeElement);e.preventDefault();B[(i+(e.shiftKey?-1:1)+B.length)%B.length].focus()}};
+  o.onclick=e=>{const b=e.target.closest("button");if(e.target===o||b?.className==="x")return close();if(!b?.dataset.do)return;if(b.dataset.do==="say")return speak([b.dataset.t]);close();DO[b.dataset.do](b.dataset,b)};
+  addEventListener("keydown",key);document.body.append(o);o.querySelector(".x").focus()}
+const gCard=t=>{let n=0;return `<p>${mk(t.r)}</p><h3>怎麼判斷</h3><div class="stp">${t.j.map(x=>x.startsWith(">>")?`<div class="sub2"><em>▸</em><span>${mk(x.slice(2))}</span></div>`:x[0]===">"?`<div class="sub"><em>▸</em><span>${mk(x.slice(1))}</span></div>`:`<div><i class="no">${++n}</i><span>${mk(x)}</span></div>`).join("")}</div>
+<h3>組成與發音</h3>${t.f.map(([R,it,z])=>`<div class="f2"><div class="fr">${R.map(([a,b],i)=>`${i?"<em>+</em>":""}<span><small>${mk(a)}</small><b>${mk(b)}</b></span>`).join("")}</div><p>${sayBtn([it])}<small>${mk(z)}</small></p></div>`).join("")}
+${t.tb.map(b=>`<h3>${b.t}</h3><table class="tb">${b.r.map((w,i)=>`<tr>${w.map(x=>i?`<td>${mk(x)}</td>`:`<th scope="col">${x}</th>`).join("")}</tr>`).join("")}</table>`).join("")}
+<h3>常見錯誤</h3>${t.x.map(([a,b,c])=>`<div class="er"><p class="no">✗ ${mk(a)}</p><p class="yes">✓ ${mk(b)}</p><p class="mu">${mk(c)}</p></div>`).join("")}<div class="hx" style="margin-top:14px"><b>記法</b>　${mk(t.m)}</div>`};
+const gShow=(id,btn)=>gModal(gTop(id).t,gCard(gTop(id)),btn);
+function gTopic(id){const k=gSt(id);if(!k)return gPlay(id,0);gModal(gTop(id).t,`<p class="c" style="font-size:1.5rem;color:var(--accent)">${star(k)}</p>${GSTAR.map(([a,b],i)=>`<button class="full ${i===k?"main":""}" data-do="gplay" data-t="${id}" data-p="${i}" ${i<=k?"":"disabled"}>${star(i+1)}　${a}${i<k?"（再練一次）":""}<small>${i<=k?b:"拿到前一顆星後開放"}</small></button>`).join("")}<button class="full" data-do="gcard" data-t="${id}">看重點卡</button>`)}
+
+/* 出題：同一觀念換題時，優先挑這次還沒出現過的 */
+function gMake(id,n){const x=gTop(id).q[n],q={...x,t:id,n};if(x.y==="O"){let M;do M=mix(x.w.map((_,i)=>i));while(M.every((v,i)=>v===i));q.m=M}else if(x.y!=="E")q.v=mix(x.o.map((_,i)=>i));return q}
+const gEach=(id,p)=>Array.from({length:10},(_,i)=>gMake(id,p*10+i));
+function gAlt(key,used){const [id,k]=key.split(":"),t=gTop(id);if(!t)return null;const L=t.q.map((_,i)=>i).filter(i=>t.q[i].k===k),F=L.filter(i=>!used.has(id+"/"+i)),c=mix(F.length?F:L)[0];if(c==null)return null;used.add(id+"/"+c);return gMake(id,c)}
+const gGo=x=>{if(!x.q.length)return gHome();g=null;Q={k:0,log:[],...x};gAsk()};
+const gPlay=(id,p)=>p?gGo({m:"star",t:id,l:gLv(id),p,q:gEach(id,p)}):gShow(id,`<button class="main full" data-do="gstart" data-t="${id}">我看懂了，開始作答</button>`);
+function gTest(l){const S=gIds(l).map(i=>mix([...Array(20).keys()].map(n=>n+10)).map(n=>[i,n])),q=[];for(let k=0;q.length<10;k++)for(const s of S)if(q.length<10&&s[k])q.push(gMake(...s[k]));gGo({m:"test",l,q:mix(q)})}
+function gReview(one){const used=new Set(),q=[],M=th().m;if(one&&M[one]){for(let i=Math.min(10,Math.max(3,M[one]));i--;){const x=gAlt(one,used);if(x)q.push(x)}return gGo({m:"review",one,q})}
+  const K=mix(gMiss()).sort((a,b)=>M[b]-M[a]);for(let r=0;r<10;r++)for(const k of K)if(q.length<10&&M[k]>r){const x=gAlt(k,used);if(x)q.push(x)}gGo({m:"review",q})}
+function gFix(){const used=new Set(Q.q.map(x=>x.t+"/"+x.n)),q=Q.q.filter((_,i)=>!Q.log[i].ok).map(x=>gAlt(gKey(x),used)).filter(Boolean);gGo({m:"fix",t:Q.t,l:Q.l,p:Q.p,q})}
+
+// 收藏練習可能混有關卡題：包成同樣的格式一起作答，x 保留原題
+const gWrap=x=>{const o=[x.options[x.correct_answer],...Object.keys(x.options).filter(k=>k!==x.correct_answer).map(k=>x.options[k])],m=/♩ = (\d+)(?:，| 時)/.exec(x.question_text);return {y:"4",x,s:x.question_text,o,z:x.explanation,b:m?+m[1]:0,v:mix(o.map((_,i)=>i))}};
+const gFid=q=>q.x?q.x.id:tid(q.t,q.n);
+
+/* 作答 */
+const gMax=()=>Q.m==="star"?2-Q.p:Q.m==="test"?0:1,gLost=()=>Q.log.filter(x=>x&&!x.ok).length;
+function gBar(){const left=Math.max(0,3-gLost());return `<div class="qb"><button data-do="gquit" aria-label="離開測驗">‹ 離開</button><div class="seg" role="img" aria-label="第 ${Q.k+1} 題，共 ${Q.q.length} 題">${Q.q.map((_,i)=>`<i class="${Q.log[i]?Q.log[i].ok?"ok":"no":i===Q.k?"cur":""}"></i>`).join("")}</div><span class="mu">${Q.k+1}/${Q.q.length}</span>${Q.m==="star"?`<span class="hearts" role="img" aria-label="剩 ${left} 顆心">${[0,1,2].map(i=>HEART(i<left)).join("")}</span>`:""}</div>`}
+const gStem=q=>q.y==="E"?"這句有一個地方寫錯，把它點出來":`<span class="ask">${q.y==="O"?"依序點字卡排好":q.y==="2"?"二選一":"選出正確答案"}</span>${gMark(q.s,Q.h>0?q.h:"")}`;
+const gTip=q=>mk(gTop(q.t).k[q.k][1]);
+const gHints=q=>{if(q.x)return "";const M=gMax(),two=Q.h>1||Q.h>0&&!q.c;return M?`${Q.h>0&&q.c?`<div class="hx"><b>線索</b>　${mk(q.c)}</div>`:""}${two?`<div class="hx"><b>重點</b>　${gTip(q)}</div>`:""}${Q.h<M&&!two?`<button class="hb" data-do="ghint">${Q.h?"再給多一點提示（2/2）":`需要提示嗎？${M>1?"（1/2）":""}`}</button>`:""}`:""};
+const gBody=q=>q.y==="O"?`<div class="wd sl" aria-label="排好的順序">${Q.o.map(i=>`<button data-do="gback" data-i="${i}">${mk(q.w[i])}</button>`).join("")||'<span class="mu">點下面的字卡，再點一次可以收回</span>'}</div><div class="wd">${q.m.map(i=>`<button class="${Q.o.includes(i)?"u":""}" data-do="gput" data-i="${i}" ${Q.o.includes(i)?'disabled aria-hidden="true"':""}>${mk(q.w[i])}</button>`).join("")}</div>`
+  :q.y==="E"?`<div class="wd sg" role="group" aria-label="句子">${q.p.map((x,i)=>`<button class="${i===Q.sel?"sel":""}" data-do="gpick" data-i="${i}" aria-pressed="${i===Q.sel}">${mk(x)}</button>`).join("")}</div>`
+  :q.v.map(i=>`<button class="op ${i===Q.sel?"sel":""}" data-do="gpick" data-i="${i}" aria-pressed="${i===Q.sel}"><span>${mk(q.o[i])}</span></button>`).join("");
+function gAsk(){Object.assign(Q,{lock:false,h:0,sel:-1,o:[]});const q=Q.q[Q.k],t=Q.m==="star"?`${Q.t} ${gTop(Q.t).t}　${star(Q.p+1)}`:Q.m==="test"?`Level ${Q.l} 跳級測驗`:Q.m==="fix"?`${Q.t}　補強練習`:Q.m==="fav"?`收藏練習　${q.x?`舊關卡 第 ${stageOf(q.x.id)} 關`:`${q.t} ${gTop(q.t).t}`}`:"觀念複習";
+  show(`${gBar()}<p class="lv">${t}</p><div class="q" id="qt">${gStem(q)}</div>${beatBtn(q.b)}<div id="ops" role="group" aria-labelledby="qt"><div id="gh" aria-live="polite">${gHints(q)}</div><div id="gb">${gBody(q)}</div><div id="fb" aria-live="polite"></div></div><div class="nx"><button class="main full" id="ok" data-do="gsure" disabled>確認</button></div>`);app.classList.add("qz")}
+const gCan=()=>{const q=Q.q[Q.k];return q.y==="O"?Q.o.length===q.w.length:Q.sel>=0};
+function gDraw(f){$("#gb").innerHTML=gBody(Q.q[Q.k]);$("#ok").disabled=!gCan();if(f)$(f)?.focus({preventScroll:true})}
+function gSure(){if(!Q||Q.lock||!gCan())return;Q.lock=true;Q.at=performance.now();hush();
+  const q=Q.q[Q.k],t=q.x?null:gTop(q.t),K=gKey(q),M=th().m,last=Q.k===Q.q.length-1,redo=!q.x&&Q.m!=="star"&&Q.m!=="test",ok=q.y==="O"?Q.o.every((v,i)=>v===i):Q.sel===(q.y==="E"?q.e:0);Q.log[Q.k]={ok};
+  if(q.x){const p=prog(),i=q.x.id;if(ok)p.bad=p.bad.filter(b=>b!==i);else{p.miss[i]=(p.miss[i]||0)+1;if(!p.bad.includes(i))p.bad.push(i)}}else if(!ok)M[K]=(M[K]||0)+1;else if(redo&&M[K]&&!--M[K])delete M[K];gSave();
+  if(!ok)app.classList.add("hurt");$(".qb").outerHTML=gBar();$("#gh").innerHTML="";
+  if(q.y==="O")$("#gb").innerHTML=`<div class="wd sl ${ok?"ok":"no"}">${Q.o.map(i=>`<button disabled>${mk(q.w[i])}</button>`).join("")}</div>`;
+  else if(q.y==="E")$("#gb").innerHTML=`<div class="wd">${q.p.map((x,i)=>`<button class="${i===q.e?"ok":i===Q.sel?"no":""}" disabled>${mk(x)}</button>`).join("")}</div>`;
+  else app.querySelectorAll(".op").forEach(b=>{const i=+b.dataset.i;b.disabled=true;b.classList.remove("sel");if(!i){b.classList.add("ok");b.insertAdjacentHTML("beforeend","<em>✓ 正解</em>")}else if(i===Q.sel){b.classList.add("no");b.insertAdjacentHTML("beforeend","<em>✗ 你選的</em>")}});
+  const left=3-gLost(),kt=t?.k[q.k][2],m=M[K]||0;
+  $("#fb").innerHTML=`<div class="fb ${ok?"":"bad"}"><h2>${ok?"答對了！":Q.m!=="star"?"答錯了":left>0?`答錯了，剩 ${left} 顆心`:`心用完了${last?"":"，還可以做完剩下的題目"}`}</h2>${q.y==="E"?`<p><s>${mk(q.p[q.e])}</s> → <b>${mk(q.r)}</b></p>`:q.y==="O"&&!ok?`<p>正解：<b>${q.w.map(mk).join("　")}</b></p>`:""}<p>${mk(q.z)}</p></div>${t?`<div class="hx"><b>重點</b>　${gTip(q)}</div>`:`${termRow(q.x)}<p id="vm" class="mu c" role="status"></p>`}${kt?`<p class="lb">主考術語，按一下聽發音</p><div class="terms">${sayBtn(kt)}</div><p id="vm" class="mu c" role="status"></p>`:""}${redo?`<p class="mu c">${ok?m?`這個觀念再答對 ${m} 次，就會移出複習`:"這個觀念已移出複習":"這個觀念留在「觀念複習」"}</p>`:""}${favRow(gFid(q))}${t?`<button class="full" data-do="gcard" data-t="${q.t}">看重點卡　${q.t} ${t.t}</button>`:q.x.bpm&&!q.b?beatBtn(q.x.bpm):""}`;
+  const n=$("#ok"),A=app.getBoundingClientRect();n.dataset.do="gnext";n.textContent=last?"看結果":"下一題";n.focus({preventScroll:true});
+  const over=Math.min($("#fb").getBoundingClientRect().bottom+84-A.bottom,$("#gb").getBoundingClientRect().top-A.top-10);if(over>0)app.scrollTo({top:app.scrollTop+over,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+function gStep(){if(!Q?.lock||performance.now()-Q.at<400)return;if(++Q.k<Q.q.length)return gAsk();gResult()}
+
+/* 結果 */
+function gResult(){const N=Q.q.length,bad=gLost(),r=N-bad,id=Q.t,l=Q.l,back=l?`<button class="full" data-do="glevel" data-n="${l}">回到主題列表</button>`:'<button class="full" data-do="home">回到主題學習</button>',fx=(c="")=>bad?`<button class="${c} full" data-do="gfix">補強 ${bad} 題錯題<small>觀念相同，換一題再試</small></button>`:"";
+  const nextB=c=>{const k=gSt(id),nx=gNext(l);return (k<3?`<button class="${c} full" data-do="gplay" data-t="${id}" data-p="${k}">挑戰第 ${k+1} 星：${GSTAR[k][0]}</button>`:"")+(nx&&nx!==id?`<button class="${k<3?"":c} full" data-do="gplay" data-t="${nx}" data-p="${gSt(nx)}">下一個主題：${nx} ${gTop(nx).t}</button>`:"")};let h;
+  if(Q.m==="star"){const ti=`<p class="mu">${id} ${gTop(id).t}　第 ${Q.p+1} 星</p>`;
+    if(bad<3){const was=gStat(l),had=gSt(id);th().s[id]=Math.max(had,Q.p+1);gSave();const s=gStat(l),k=gSt(id);h=`<div class="res">${ti}<div class="stars" role="img" aria-label="${k} 顆星">${[1,2,3].map(i=>i<=k?`<span style="animation-delay:${i*.15}s">★</span>`:"<s>★</s>").join("")}</div><h1>${fmtI(bad?"Bravo！":"Bravissimo！")}</h1><p>答對 ${r} / ${N} 題，${had>Q.p?"複習完成":`點亮第 ${Q.p+1} 顆星`}</p>${s.all&&!was.all?`<p class="un">Level ${l} 全部精熟！</p>`:s.ok&&!was.ok?`<p class="un">Level ${l} 已通過！</p>`:""}</div>${fx("main")}${nextB(bad?"":"main")}${back}`}
+    else h=`<div class="res bad" role="alert">${ti}<h1>${fmtI("Da Capo！")}</h1><p>這次答對 ${r} 題，答對 8 題以上才能點亮星星。</p></div><button class="main full" data-do="gplay" data-t="${id}" data-p="${Q.p}">再試一次</button>${fx()}${back}`}
+  else if(Q.m==="fix")h=`<div class="res"><p class="mu">${id} ${gTop(id).t}</p><h1>${bad?"補強結果":"補強完成！"}</h1><p>答對 ${r} / ${N} 題，${bad?"答錯的觀念留在「觀念複習」":"這次答錯的觀念都答對了"}</p></div>${gSt(id)>Q.p?nextB("main"):`<button class="main full" data-do="gplay" data-t="${id}" data-p="${Q.p}">再挑戰第 ${Q.p+1} 星</button>`}${back}`;
+  else if(Q.m==="test"){if(!bad){th().p[l]=1;gSave()}const W=[...new Set(Q.q.filter((_,i)=>!Q.log[i].ok).map(q=>q.t))];h=`<div class="res"><p class="mu">Level ${l} 跳級測驗</p><h1>${bad?"還差一點":`Level ${l} 已通過！`}</h1><p>答對 ${r} / ${N} 題${bad?"，先補強下面的主題再回來挑戰。":"，全部答對！"}</p></div>${W.map((i,n)=>`<button class="full ${n?"":"main"}" data-do="gtopic" data-t="${i}">補強 ${i} ${gTop(i).t}</button>`).join("")}${bad?`<button class="full" data-do="gtest" data-n="${l}">再測一次</button>`:""}${back}`}
+  else if(Q.m==="fav"){const H=thIndex(),w=Q.q.filter((_,i)=>!Q.log[i].ok).map(q=>q.x||H.get(gFid(q)));h=`<div class="res"><h1>練習完成</h1><p>答對 ${r} / ${N} 題</p></div><button class="main full" data-do="fplay">再練一次</button><button class="full" data-do="favs">回到題目收藏</button>${w.length?`<h3>這次答錯的題目</h3>${wrongList(w)}`:""}`}
+  else{const n=gMiss().length,o=Q.one&&th().m[Q.one]?Q.one:"";h=`<div class="res"><h1>${n?"複習結果":"觀念都複習完了！"}</h1><p>答對 ${r} / ${N} 題${n?`，還有 ${n} 個觀念待複習`:""}</p></div>${n?`<button class="main full" data-do="greview" ${o?`data-k="${o}"`:""}>${Q.one&&!o?"複習其他觀念":"再複習一次"}</button><button class="full" data-do="gbook">回到觀念清單</button>`:""}${back}`}
+  show(h)}
+const GDO={gcards:()=>{gcL=0;gCards()},gcf:d=>{gcL=+d.l;gCards();$(".chips .on")?.focus({preventScroll:true})},gpage:d=>gPage(d.t),glevel:d=>gLevel(+d.n),gtopic:d=>gTopic(d.t),gplay:d=>gPlay(d.t,+d.p),gstart:d=>gGo({m:"star",t:d.t,l:gLv(d.t),p:0,q:gEach(d.t,0)}),gtest:d=>gTest(+d.n),gbook:()=>{gOpen="";gBook()},gfold:d=>{const y=app.scrollTop;gOpen=gOpen===d.k?"":d.k;gBook();app.scrollTop=y;$(`.it-h[data-k="${d.k}"]`)?.focus({preventScroll:true})},greview:d=>gReview(d.k),gfix:()=>gFix(),gcard:d=>gShow(d.t),
+  ghint:()=>{const q=Q.q[Q.k];Q.h++;$("#gh").innerHTML=gHints(q);$("#qt").innerHTML=gStem(q);$("#gh .hb")?.focus({preventScroll:true})},
+  gpick:d=>{if(!Q.lock){Q.sel=+d.i;gDraw(`[data-do=gpick][data-i="${d.i}"]`)}},gput:d=>{if(!Q.lock&&!Q.o.includes(+d.i)){Q.o.push(+d.i);gDraw("[data-do=gput]:not(:disabled)")}},gback:d=>{if(!Q.lock){Q.o=Q.o.filter(i=>i!==+d.i);gDraw(`[data-do=gput][data-i="${d.i}"]`)}},
+  gsure:()=>gSure(),gnext:()=>gStep(),gquit:()=>Q.m==="fav"?favs():Q.m==="review"?gBook():Q.l?gLevel(Q.l):gHome()};
+addEventListener("keydown",e=>{if(document.querySelector(".mask")||!Q||Q.lock||!$("[data-do=gsure]"))return;const q=Q.q[Q.k],i="1234".indexOf(e.key),L=q.v||q.p?.map((_,i)=>i);if(i>=0&&e.key&&L&&i<L.length)return GDO.gpick({i:L[i]});if(e.key==="Enter"&&!e.repeat&&gCan()&&(e.target===document.body||e.target.matches?.(".sel"))){e.preventDefault();gSure()}});
+
 /* ===== 設定 ===== */
-// 更新：抓最新的三個檔案，版號與檔案內容都和「目前正在使用的」比對。
+// 更新：抓最新的檔案，版號與檔案內容都和「目前正在使用的」比對。
 // 都相同就留在原畫面；任何一項不同才重新載入，並回到原本的畫面，列出更新了什麼
-const BANKS=[["terms.js","TERMS_DATA","音樂術語題庫"],["history.js","HISTORY_DATA","西洋音樂史題庫"]];
-const bankOf=(t,k)=>{const i=t.indexOf("{",t.indexOf("window."+k));try{return JSON.parse(t.slice(i,t.lastIndexOf("}")+1))}catch(e){const w={};new Function("window",t)(w);return w[k]}}; // 題庫檔若手動改成非標準 JSON，改用執行方式讀取
+const BANKS=[["terms.js","TERMS_DATA","音樂術語題庫"],["terms-theme.js","TERMS_THEME","音樂術語主題學習"],["history.js","HISTORY_DATA","西洋音樂史題庫"]];
+const bankOf=(t,k)=>{if(!t)return;const i=t.indexOf("{",t.indexOf("window."+k));try{return JSON.parse(t.slice(i,t.lastIndexOf("}")+1))}catch(e){const w={};new Function("window",t)(w);return w[k]}}; // 題庫檔若手動改成非標準 JSON，改用執行方式讀取
 const verOf=t=>t.match(/音樂問答旅程 v(\d[\d.]*)/)?.[1]||"";
 async function update(b,m){b.disabled=true;m.textContent="檢查中…";const stop=t=>{m.textContent=t;b.disabled=false};
   if(navigator.onLine===false)return stop("目前沒有網路，請連線後再試");
-  let diff=[],done=false;const get=async u=>{const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw 0;return r.text()};
+  let diff=[],done=false;const get=async u=>{const r=await fetch(u,{cache:"no-cache"});if(r.status===404&&u==="terms-theme.js")return "";if(!r.ok)throw 0;return r.text()}; // 沒有上傳主題學習檔時視為沒有這個功能
   try{const [html,...B]=await Promise.all([location.href.split("#")[0],...BANKS.map(x=>x[0])].map(get));
     const own=d=>[...d.querySelectorAll("script:not([src]),style")].map(e=>e.textContent.replace(/\r/g,"").trim()).concat([...d.querySelectorAll("title,meta,link,script[src]")].map(e=>e.outerHTML)),now=new Set(own(document)),N=own(new DOMParser().parseFromString(html,"text/html"));
     const v0=verOf(document.querySelector(".cr").textContent),v1=verOf(html);
@@ -339,11 +468,11 @@ function settings(){const o=document.createElement("div"),back=document.activeEl
   o.onclick=e=>{const b=e.target.closest("button");if(b&&"up"in b.dataset)return update(b,o.querySelector(".ups"));if(e.target===o||b?.className==="x")return close();if(!b)return;if(b.dataset.k){r.dataset.skin=b.dataset.k;ls.set("mq_skin",b.dataset.k)}if(b.dataset.f){r.dataset.fs=b.dataset.f;ls.set("mq_fs",b.dataset.f)}if("sw"in b.dataset){close();login()}mark()};
   const F=o.querySelector(".nr");if(F)F.onsubmit=e=>{e.preventDefault();const i=o.querySelector("#pn"),m=o.querySelector(".nm"),v=i.value.trim(),say=(t,bad)=>{m.textContent=t;m.className="nm"+(bad?" err":"")};
     if(!v)return say("請輸入名字",1);if(v===db.cur)return say("名字沒有變更");if(Object.hasOwn(db.p,v))return say("這個名字已有其他挑戰者使用",1);
-    rename(v);i.value=v;say("✓ 已改名，進度都保留");if($(".topic"))topics();else if($(".grid"))home(page)};
+    rename(v);i.value=v;say("✓ 已改名，進度都保留");if($(".topic"))topics();else if($(".grid")||$(".t4"))home(page)};
   addEventListener("keydown",key);document.body.append(o);mark();o.querySelector(".x").focus()}
 
 /* ===== 事件 ===== */
-const DO={settings,topics,home:()=>home(g&&g.n>=0?undefined:page),quit:()=>g.mode==="fav"?favs():g.mode==="bad"?(g=null,badbook()):home(g.n/PAGE|0),fav,favs,fplay,flv:d=>{F.lv=+d.l;F.max=20;drawFavs()},fpick:()=>{F.pick=F.pick?null:new Set();drawFavs()},fall:()=>{const L=favList(),all=L.every(x=>F.pick.has(x.q.id));L.forEach(x=>all?F.pick.delete(x.q.id):F.pick.add(x.q.id));drawFavs()},fset:d=>fset(+d.l),frow:d=>frow(d.id),fmore:()=>{F.max+=20;drawFavs()},next,practice,badbook,book,
+const DO={...GDO,settings,topics,home:()=>home(g&&g.n>=0?undefined:page),quit:()=>g.mode==="fav"?favs():g.mode==="bad"?(g=null,badbook()):home(g.n/PAGE|0),fav,favs,fplay,flv:d=>{F.lv=+d.l;F.max=20;drawFavs()},fpick:()=>{F.pick=F.pick?null:new Set();drawFavs()},fall:()=>{const L=favList(),all=L.every(x=>F.pick.has(x.q.id));L.forEach(x=>all?F.pick.delete(x.q.id):F.pick.add(x.q.id));drawFavs()},fset:d=>fset(+d.l),frow:d=>frow(d.id),fmore:()=>{F.max+=20;drawFavs()},next,practice,badbook,book,
   pick:d=>{db.cur=players()[d.i];save();topics()},topic:d=>{T=TOPICS[d.i];F={lv:0,cat:"",sort:"new",q:"",max:20,pick:null,open:""};cat="";home()},page:d=>home(+d.n),play:d=>play(+d.n),ans:d=>pick(+d.i),confirm:confirmAns,beat:(d,b)=>beat(b),say:d=>speak([d.t]),bmore:()=>{bmax+=60;list()},cat:d=>{cat=d.c;bmax=60;app.querySelectorAll(".chips button").forEach(b=>{const on=b.dataset.c===cat;b.className=on?"on":"";b.setAttribute("aria-pressed",on)});list()}};
 app.addEventListener("click",e=>{const b=e.target.closest("[data-do]");if(b&&!b.disabled)DO[b.dataset.do](b.dataset,b)});
 addEventListener("keydown",e=>{if(document.querySelector(".mask")||!g||e.target.tagName==="INPUT")return;const i="1234".indexOf(e.key);if(!$(".op")||g.lock)return;if(i>=0)pick(i);else if(e.key==="Enter"&&!e.repeat&&g.sel!=null&&(e.target===document.body||e.target.matches(".op.sel"))){e.preventDefault();confirmAns()}});
@@ -352,10 +481,11 @@ addEventListener("keydown",e=>{if(document.querySelector(".mask")||!g||e.target.
 function start(s){if(!TOPICS.some(t=>t.data))return app.innerHTML='<p class="c">題庫載入失敗，請重新整理頁面。</p>';
   if(!db.cur||!Object.hasOwn(db.p,db.cur))return login();
   const t=s&&TOPICS.find(t=>t.id===s.t&&t.data);if(!t)return topics();T=t;
+  if(s.Q&&TH()&&s.Q.q.every(x=>gTop(x.t)?.q[x.n])){Q=s.Q;Q.log=Q.log.slice(0,Q.k);return gAsk()}
   const q=(s.q||[]).map(i=>index().get(i));if(!q.length||q.some(x=>!x))return home();
   g={n:s.n,mode:s.m,q,k:s.k,log:s.log.slice(0,s.k)};ask()}
 const hot=window.claude?.hot;
-hot?.snapshot?.(()=>({t:T?.id,...(g&&g.k<g.q.length&&$(".op")?{n:g.n,m:g.mode,q:g.q.map(x=>x.id),k:g.k,log:g.log}:{})}));
+hot?.snapshot?.(()=>({t:T?.id,...(Q&&$(".qz")&&!g?{Q}:{}),...(g&&g.k<g.q.length&&$(".op")?{n:g.n,m:g.mode,q:g.q.map(x=>x.id),k:g.k,log:g.log}:{})}));
 // 更新後重新載入：回到原本的主題與頁次，並重新打開設定
 const boot=d=>{let u=null;try{u=JSON.parse(sessionStorage.getItem("mq_up"));sessionStorage.removeItem("mq_up")}catch(e){}
   if(!u||!TOPICS.some(t=>t.data))return start(d);
